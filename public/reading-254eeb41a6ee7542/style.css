@@ -29,7 +29,7 @@ h1 span{display:block;font:600 clamp(11px,1.5svh,15px)/1.6 var(--sans);text-tran
 .scene img{position:absolute;inset:0;width:100%;height:163%;object-fit:cover}
 .invitation{width:min(91%,900px);margin-top:1svh}
 .invitation h2{font-size:clamp(23px,3.1svh,31px);font-style:italic;line-height:1.2}
-.invitation p,.context p{font-size:clamp(15px,1.85svh,18px);line-height:1.55;max-width:43em;margin:.75em auto 0;text-wrap:pretty}
+.invitation p,#deck > .context p{font-size:clamp(15px,1.85svh,18px);line-height:1.55;max-width:43em;margin:.75em auto 0;text-wrap:pretty}
 .enter,nav button{display:inline-block;border-radius:5px;font-weight:600;text-decoration:none;transition:background .2s,color .2s,transform .2s}
 .enter{background:var(--pink);color:var(--plum);margin-top:2.7svh;text-transform:uppercase;letter-spacing:.16em;padding:14px 40px;font-size:14px;box-shadow:0 0 0 3px var(--ink),0 0 0 4px #d79f6899}
 .enter span{margin-left:12px}
@@ -44,8 +44,8 @@ header a:hover,footer a:hover{color:var(--cream)}
 header a:first-child{font:600 22px var(--display)}
 header a:last-child{text-align:right;font-weight:600}
 header small{display:block;color:var(--text);font-weight:400}
-.context{margin:clamp(22px,2.5vw,40px) auto 21px}
-.context p{max-width:52em;font-size:clamp(15px,1.22vw,18px);text-wrap:balance}
+#deck > .context{margin:clamp(22px,2.5vw,40px) auto 21px}
+#deck > .context p{max-width:52em;font-size:clamp(15px,1.22vw,18px);text-wrap:balance}
 blockquote{font-size:clamp(23px,2.25vw,34px);margin:.52em auto 0;font-style:italic;line-height:1.15}
 #deck h2{font-size:clamp(32px,3.55vw,56px);margin:15px auto 25px;letter-spacing:-.025em;outline:none}
 nav{display:flex;justify-content:center;gap:clamp(8px,1.1vw,18px);flex-wrap:wrap}
@@ -109,7 +109,7 @@ article{display:flex;flex-direction:column;text-align:left;height:min(665px,89sv
 .action-key div{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;margin-bottom:4px;color:var(--plum);font-weight:600}
 .action-key b,.action-mark{display:inline-grid;place-items:center;border-radius:50%;background:#f3d49e;color:var(--plum);font:700 15px/1 system-ui}
 .action-key b{width:19px;height:19px}
-.action-key span{display:inline-flex;align-items:center;gap:4px}
+.action-key span{display:inline-flex;white-space:nowrap;align-items:center;gap:4px}
 .action-key .partial,.action-mark.partial{background:#e6d9f0}
 .action-key .observed,.action-mark.observed{background:#9b4825;color:#fff}
 .action-key .context,.action-mark.context{background:#d1deeb;font-family:Georgia,serif}
