@@ -106,11 +106,13 @@ article{display:flex;flex-direction:column;text-align:left;height:min(665px,89sv
 
 /* Source notes for individual claims in the 2024 readings */
 .action-key{margin:12px 0 0;padding:9px 0;border-block:1px solid #dac8aa;color:#66536a;font:400 12px/1.55 var(--sans);cursor:default}
-.action-key div{display:flex;align-items:center;gap:5px;color:var(--plum);font-weight:600}
+.action-key div{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;margin-bottom:4px;color:var(--plum);font-weight:600}
 .action-key b,.action-mark{display:inline-grid;place-items:center;border-radius:50%;background:#f3d49e;color:var(--plum);font:700 15px/1 system-ui}
 .action-key b{width:19px;height:19px}
-.action-key b+b{margin-left:8px}
-.action-key b+b,.action-mark.partial{background:#e6d9f0}
+.action-key span{display:inline-flex;align-items:center;gap:4px}
+.action-key .partial,.action-mark.partial{background:#e6d9f0}
+.action-key .observed,.action-mark.observed{background:#9b4825;color:#fff}
+.action-key .context,.action-mark.context{background:#d1deeb;font-family:Georgia,serif}
 .action-mark{width:25px;height:25px;vertical-align:middle;margin:0 2px 2px 4px;box-shadow:inset 0 0 0 1px #40264d38}
 .action-mark:hover,.action-mark[aria-expanded=true]{background:var(--plum);color:white}
 .action-mark:focus-visible{outline-color:var(--plum);outline-offset:1px}
@@ -118,4 +120,4 @@ article{display:flex;flex-direction:column;text-align:left;height:min(665px,89sv
 .action-note strong,.action-note a{display:block;font-weight:600}
 .action-note strong{margin-bottom:5px;color:var(--plum)}
 .action-note a{margin-top:6px}
-@media(max-width:370px){.action-key{font-size:11px}.action-key b+b{margin-left:0}}
+@media(max-width:370px){.action-key{font-size:11px}}
