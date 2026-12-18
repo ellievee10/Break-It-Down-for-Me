@@ -130,3 +130,4 @@ article{display:flex;flex-direction:column;text-align:left;height:min(665px,89sv
 @media(max-width:370px){.action-key{font-size:11px}.action-note{padding-inline:10px}}
 
 :is(.action-key b,.action-mark).proposed{background:#f7dfda;color:#572e49}
+:is(.action-key b,.action-mark).court{background:var(--plum);color:var(--cream)}

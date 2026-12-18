@@ -1,5 +1,16 @@
 // Proposed identifies a policy described in the 2024 deck. Sources give policy context.
 const actions = {
+  "dobbs": {
+    "status": "court",
+    "title": "Supreme Court overturned Roe v. Wade",
+    "text": "On June 24, 2022, the Supreme Court overruled Roe v. Wade and Planned Parenthood v. Casey in Dobbs v. Jackson Women’s Health Organization. The ruling ended federal constitutional protection for abortion and returned the authority to regulate it to elected representatives. It did not impose a nationwide ban.",
+    "sources": [
+      {
+        "label": "U.S. Supreme Court · Dobbs opinion, June 24, 2022",
+        "url": "https://www.supremecourt.gov/opinions/21pdf/19-1392_6j37.pdf"
+      }
+    ]
+  },
   "paris": {
     "status": "done",
     "title": "U.S. left the Paris Agreement",
@@ -1124,6 +1135,7 @@ const actionMatches = {
       "mail": "150-year-old law"
     },
     "2": {
+      "dobbs": "Abortion",
       "national": "national abortion ban",
       "medication": "mifepristone",
       "mail": "Comstock Act",
@@ -1290,6 +1302,7 @@ const actionMatches = {
 };
 
 const marks = {
+  court: ['⚖','Roe overturned · 2022'],
   proposed: ['◇','Proposed'],
   done: ['✓','Implemented'],
   enacted: ['§','Enacted · rollout pending'],
