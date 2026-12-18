@@ -110,7 +110,7 @@ article{display:flex;flex-direction:column;text-align:left;height:min(665px,89sv
 .action-key span{display:inline-flex;white-space:nowrap;align-items:center;gap:4px}
 .action-key b,.action-mark{display:inline-flex;align-items:center;justify-content:center;background:#f3d49e;color:var(--plum);border-radius:20px;font:600 14px/1 system-ui}
 .action-key b{width:19px;height:19px}
-:is(.action-key b,.action-mark):is(.partial,.limited,.enacted){background:#e6d9f0}
+:is(.action-key b,.action-mark):is(.partial,.limited,.enacted,.existing,.state,.investigation,.abortion){background:#e6d9f0}
 :is(.action-key b,.action-mark).observed{background:#9b4825;color:white}
 :is(.action-key b,.action-mark).reversed{background:#d1deeb}
 .action-mark{min-width:34px;min-height:25px;gap:3px;padding:0 6px;vertical-align:middle;margin:0 1px 2px 3px;font:600 12px/1 var(--sans);box-shadow:inset 0 0 0 1px #40264d38}
@@ -130,4 +130,4 @@ article{display:flex;flex-direction:column;text-align:left;height:min(665px,89sv
 @media(max-width:370px){.action-key{font-size:11px}.action-note{padding-inline:10px}}
 
 :is(.action-key b,.action-mark).proposed{background:#f7dfda;color:#572e49}
-:is(.action-key b,.action-mark).court{background:var(--plum);color:var(--cream)}
+

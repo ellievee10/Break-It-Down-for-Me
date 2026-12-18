@@ -1,13 +1,17 @@
 // Proposed identifies a policy described in the 2024 deck. Sources give policy context.
 const actions = {
   "dobbs": {
-    "status": "court",
-    "title": "Supreme Court overturned Roe v. Wade",
-    "text": "On June 24, 2022, the Supreme Court overruled Roe v. Wade and Planned Parenthood v. Casey in Dobbs v. Jackson Women’s Health Organization. The ruling ended federal constitutional protection for abortion and returned the authority to regulate it to elected representatives. It did not impose a nationwide ban.",
+    "status": "abortion",
+    "title": "Roe overturned in 2022. State bans followed.",
+    "text": "On June 24, 2022, the Supreme Court overruled Roe v. Wade and Planned Parenthood v. Casey in Dobbs. The decision ended federal constitutional protection for abortion. By November 16, 2026, KFF counted 13 states with abortion bans and seven with limits at 6 to 12 weeks. The ruling did not impose a nationwide ban.",
     "sources": [
       {
         "label": "U.S. Supreme Court · Dobbs opinion, June 24, 2022",
         "url": "https://www.supremecourt.gov/opinions/21pdf/19-1392_6j37.pdf"
+      },
+      {
+        "label": "KFF · state abortion policies, November 2026",
+        "url": "https://www.kff.org/womens-health-policy/abortion-in-the-u-s-dashboard/"
       }
     ]
   },
@@ -150,8 +154,12 @@ const actions = {
   "military": {
     "status": "partial",
     "title": "Pentagon adopted restrictions under challenge",
-    "text": "The Pentagon adopted restrictions on transgender military service in 2025. In December 2026 a judge allowed a challenge to proceed as a class action. The scope of enforcement remains contested.",
+    "text": "The Pentagon adopted service restrictions in 2025. In 2026 the Navy directed separation processing for members meeting specified gender dysphoria criteria. In December a judge allowed a class action challenging the policy to proceed.",
     "sources": [
+      {
+        "label": "U.S. Navy · 2026 separation guidance",
+        "url": "https://www.mynavyhr.navy.mil/Portals/55/Messages/ALNAV/ALN2026/ALN26011.pdf?ver=WALW5r9GdQkuxd8dwKc0_g%3D%3D#page=2"
+      },
       {
         "label": "Stars and Stripes, December 8, 2026",
         "url": "https://www.stripes.com/theaters/us/2026-12-08/class-action-transgender-military-ban-23699830.html"
@@ -194,11 +202,15 @@ const actions = {
   "price": {
     "status": "partial",
     "title": "Local food purchasing funds cut",
-    "text": "In March 2025 Vermont received USDA termination notices for two agreements that supported local food purchases, including purchases by schools.",
+    "text": "In March 2025 Vermont received USDA termination notices for two agreements that supported local food purchases, including purchases by schools. In July 2025 USDA announced the end of its Regional Food Business Centers program while honoring existing grant commitments.",
     "sources": [
       {
         "label": "Vermont Agency of Agriculture",
         "url": "https://agriculture.vermont.gov/agency-agriculture-food-markets-news/usda-funding-local-food-purchasing-programs-terminated"
+      },
+      {
+        "label": "USDA · regional food business centers",
+        "url": "https://www.ams.usda.gov/press-release/termination-regional-food-business-centers-programs"
       }
     ]
   },
@@ -475,7 +487,7 @@ const actions = {
     ]
   },
   "adult": {
-    "status": "limited",
+    "status": "state",
     "title": "Texas age checks upheld",
     "text": "Texas enacted age checks for covered sites in 2023. The U.S. Supreme Court upheld them in June 2025. Adults can still access the sites after verification.",
     "sources": [
@@ -512,7 +524,7 @@ const actions = {
     ]
   },
   "biometric": {
-    "status": "partial",
+    "status": "limited",
     "title": "Immigration officers’ biometric scans",
     "text": "A January 2026 lawsuit cites a DHS privacy analysis acknowledging that Mobile Fortify could capture images of U.S. citizens. This documents the scope of the technology. The allegations in the complaint are not a court finding.",
     "sources": [
@@ -560,7 +572,7 @@ const actions = {
     ]
   },
   "names": {
-    "status": "partial",
+    "status": "investigation",
     "title": "Federal action on student records",
     "text": "The Education Department investigated schools over parental access to information about names and pronouns.",
     "sources": [
@@ -686,20 +698,6 @@ const actions = {
       }
     ]
   },
-  "kidswork": {
-    "status": "proposed",
-    "title": "Relax restrictions on hazardous work by minors",
-    "sources": [
-      {
-        "label": "Labor Department · ages 16–17",
-        "url": "https://www.dol.gov/agencies/whd/youthrules/young-workers/non-ag-16-17"
-      },
-      {
-        "label": "Labor Department · nonfarm occupations",
-        "url": "https://www.dol.gov/agencies/whd/fact-sheets/43-child-labor-non-agriculture"
-      }
-    ]
-  },
   "service": {
     "status": "proposed",
     "title": "Limit VA care to service-connected conditions",
@@ -735,6 +733,10 @@ const actions = {
       {
         "label": "USCIS · H-2B",
         "url": "https://www.uscis.gov/working-in-the-united-states/temporary-workers/h-2b-non-agricultural-workers/temporary-increase-in-h-2b-nonimmigrant-visas-for-fy-2024"
+      },
+      {
+        "label": "State Department · country-specific restrictions",
+        "url": "https://travel.state.gov/en/newsroom/visas/2026/suspension-of-visa-issuance-to-foreign-nationals-to-protect-the-security-of-the-united-states.html"
       }
     ]
   },
@@ -778,7 +780,7 @@ const actions = {
   },
   "screen": {
     "status": "proposed",
-    "title": "Privatize airport security screening",
+    "title": "Expand private screening across airports",
     "sources": [
       {
         "label": "Senate hearing · screening proposal",
@@ -811,6 +813,14 @@ const actions = {
       {
         "label": "KFF · 2026 home care policies",
         "url": "https://www.kff.org/medicaid/states-management-of-medicaid-home-care-spending-in-2026/"
+      },
+      {
+        "label": "Arizona · pending waiver requests",
+        "url": "https://azahcccs.gov/Resources/Downloads/1115Waiver/V1DraftSPC_ArizonaDemonstrationRenewalProposal2027-2032.pdf#page=59"
+      },
+      {
+        "label": "Arizona · five-year limit proposal",
+        "url": "https://www.azahcccs.gov/AmericanIndians/Downloads/Consultations/Meetings/2026/July152026SpecialTribalConsultationPresentationSlides.pdf#page=113"
       }
     ]
   },
@@ -831,6 +841,10 @@ const actions = {
       {
         "label": "White House",
         "url": "https://www.whitehouse.gov/presidential-actions/2025/09/saving-tiktok-while-protecting-national-security/"
+      },
+      {
+        "label": "TikTok · U.S. joint venture, January 2026",
+        "url": "https://newsroom.tiktok.com/announcement-from-the-new-tiktok-usds-joint-venture-llc?lang=en"
       }
     ]
   },
@@ -997,6 +1011,95 @@ const actions = {
         "url": "https://www.govinfo.gov/app/details/BILLS-119s1671is"
       }
     ]
+  },
+  "texasMail": {
+    "status": "state",
+    "title": "Texas pursued abortion pill shipments",
+    "text": "In January 2026 the Texas attorney general sued an out-of-state provider over shipments of abortion medication to Texas. This was a state enforcement action, separate from the federal Comstock Act proposal.",
+    "sources": [
+      {
+        "label": "Texas attorney general · January 2026",
+        "url": "https://www.texasattorneygeneral.gov/news/releases/attorney-general-ken-paxton-sues-abortionist-sending-pills-kill-unborn-babies-texas"
+      }
+    ]
+  },
+  "schoolTX": {
+    "status": "state",
+    "title": "Texas funded private school tuition",
+    "text": "In August 2026 the Texas comptroller reported that more than 100,000 students received state education accounts. Families can use these accounts for approved expenses including private school tuition. The federal scholarship credit has its own timeline.",
+    "sources": [
+      {
+        "label": "Texas comptroller · August 2026",
+        "url": "https://comptroller.texas.gov/about/media-center/news/20260813-comptroller-don-huffines-announces-100000-students-receiving-texas-education-freedom-accounts-1786645098165"
+      }
+    ]
+  },
+  "training": {
+    "status": "state",
+    "title": "Iowa permits limited training exceptions",
+    "text": "Iowa law allows officials to approve exceptions for 16- and 17-year-olds in certain training programs. Hazardous tasks must be incidental to training. Federal child labor restrictions still apply to covered employers.",
+    "sources": [
+      {
+        "label": "Iowa Code § 92.8A · 2025",
+        "url": "https://www.legis.iowa.gov/docs/code/2025/92.8A.pdf#page=1"
+      },
+      {
+        "label": "Labor Department · ages 16–17",
+        "url": "https://www.dol.gov/agencies/whd/youthrules/young-workers/non-ag-16-17"
+      },
+      {
+        "label": "Labor Department · nonfarm occupations",
+        "url": "https://www.dol.gov/agencies/whd/fact-sheets/43-child-labor-non-agriculture"
+      }
+    ]
+  },
+  "dual": {
+    "status": "existing",
+    "title": "Limited default enrollment already exists",
+    "text": "With approval from both CMS and the state, a plan can enroll certain Medicaid managed care members in an affiliated Medicare Advantage special needs plan when they first qualify for Medicare. They can opt out. This option is limited to eligible members of those plans.",
+    "sources": [
+      {
+        "label": "CMS · 2026 enrollment guidance, § 40.1.5",
+        "url": "https://www.cms.gov/files/document/cy-2026-cd-enrollment-and-disenrollment-guidance.pdf#page=62"
+      }
+    ]
+  },
+  "screenExample": {
+    "status": "existing",
+    "title": "Private contractors already screen at some airports",
+    "text": "Under an existing voluntary program, TSA can contract with private screeners. San Francisco International Airport uses a private company for passenger and baggage screening under TSA oversight.",
+    "sources": [
+      {
+        "label": "San Francisco International Airport",
+        "url": "https://www.flysfo.com/about/airport-operations/safety-security"
+      },
+      {
+        "label": "Senate hearing · screening program",
+        "url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg65530/html/CHRG-119shrg65530.htm"
+      }
+    ]
+  },
+  "nwsStaff": {
+    "status": "partial",
+    "title": "Weather service staffing fell",
+    "text": "The National Weather Service told federal auditors that workforce reductions, including deferred resignations, reduced staffing capacity. This is a staffing change within the public service.",
+    "sources": [
+      {
+        "label": "GAO · weather safety report",
+        "url": "https://www.gao.gov/assets/gao-26-107680.pdf#page=12"
+      }
+    ]
+  },
+  "overtime": {
+    "status": "reversed",
+    "title": "Higher overtime thresholds struck down",
+    "text": "A court struck down the 2024 salary threshold increase for certain overtime exemptions. In May 2026 the Labor Department restored the 2019 thresholds in its regulations.",
+    "sources": [
+      {
+        "label": "Labor Department · May 14, 2026",
+        "url": "https://www.dol.gov/index.php/newsroom/releases/whd/whd20260514"
+      }
+    ]
   }
 };
 
@@ -1005,12 +1108,14 @@ const actionMatches = {
     "1": {
       "education": "abolishment of the Department of Education",
       "school": "school choice",
-      "edu": "critical race theory"
+      "edu": "critical race theory",
+      "schoolTX": "private education"
     },
     "2": {
       "education": "Abolish the Department of Education",
       "school": "school choice",
-      "parents": "sue schools"
+      "parents": "sue schools",
+      "schoolTX": "private or religious schools"
     },
     "3": {
       "edu": "what local schools can teach",
@@ -1036,7 +1141,8 @@ const actionMatches = {
     },
     "4": {
       "union2": "forming unions",
-      "kidswork": "child labor"
+      "training": "child labor",
+      "overtime": "overtime pay"
     },
     "5": {
       "price": "small and medium sized farms",
@@ -1093,7 +1199,7 @@ const actionMatches = {
       "family": "marriage-promotion programming"
     },
     "3": {
-      "kidswork": "dangerous conditions"
+      "training": "dangerous conditions"
     },
     "4": {
       "education": "of Education",
@@ -1132,14 +1238,16 @@ const actionMatches = {
       "birth": "contraception access",
       "national": "ban abortion nationwide",
       "medication": "mifepristone",
-      "mail": "150-year-old law"
+      "mail": "150-year-old law",
+      "dobbs": "women's health rights"
     },
     "2": {
       "dobbs": "Abortion",
       "national": "national abortion ban",
       "medication": "mifepristone",
       "mail": "Comstock Act",
-      "reporting": "report all abortions"
+      "reporting": "report all abortions",
+      "texasMail": "mailed"
     },
     "3": {
       "birth": "contraception access",
@@ -1155,7 +1263,8 @@ const actionMatches = {
       "child": "child tax credits"
     },
     "2": {
-      "bank": "financial market risk-taking"
+      "bank": "financial market risk-taking",
+      "overtime": "paying overtime"
     },
     "3": {
       "premium": "tax on health insurance"
@@ -1219,7 +1328,8 @@ const actionMatches = {
       "clean": "green energy sources"
     },
     "3": {
-      "forecast": "privatize weather forecasts"
+      "forecast": "privatize weather forecasts",
+      "nwsStaff": "National Weather Service"
     }
   },
   "The Hierophant": {
@@ -1252,7 +1362,8 @@ const actionMatches = {
   "The Emperor": {
     "1": {
       "dhsagency": "Department of Homeland Security",
-      "screen": "Transportation Security Administration"
+      "screen": "Transportation Security Administration",
+      "screenExample": "privatizing"
     },
     "2": {
       "fed": "career civil servants"
@@ -1261,12 +1372,14 @@ const actionMatches = {
   "The Hermit": {
     "1": {
       "med2": "insurer regulations",
-      "advantage": "Medicare Advantage the default",
-      "limits": "lifetime caps"
+      "advantage": "the default",
+      "limits": "lifetime caps",
+      "dual": "Medicare Advantage"
     },
     "2": {
       "med2": "of insurers",
-      "advantage": "default enrollment plan"
+      "advantage": "default enrollment plan",
+      "dual": "Medicare Advantage"
     },
     "3": {
       "med3": "negotiating with pharmaceutical companies"
@@ -1302,14 +1415,50 @@ const actionMatches = {
 };
 
 const marks = {
-  court: ['⚖','Roe overturned · 2022'],
-  proposed: ['◇','Proposed'],
-  done: ['✓','Implemented'],
-  enacted: ['§','Enacted · rollout pending'],
-  partial: ['◐','Partial or limited'],
-  limited: ['◐','State age check only'],
-  observed: ['↗','Measured outcome'],
-  reversed: ['↶','Blocked or reversed'],
+  "done": [
+    "✓",
+    "Implemented"
+  ],
+  "enacted": [
+    "§",
+    "Enacted · rollout pending"
+  ],
+  "partial": [
+    "◐",
+    "Partial or limited"
+  ],
+  "abortion": [
+    "◐",
+    "Partial · Roe overturned in 2022"
+  ],
+  "state": [
+    "◐",
+    "Partial · state action"
+  ],
+  "existing": [
+    "◐",
+    "Limited existing program"
+  ],
+  "limited": [
+    "◐",
+    "Limited scope"
+  ],
+  "investigation": [
+    "◐",
+    "Investigation"
+  ],
+  "proposed": [
+    "◇",
+    "Proposed"
+  ],
+  "observed": [
+    "↗",
+    "Measured outcome"
+  ],
+  "reversed": [
+    "↶",
+    "Blocked or reversed"
+  ]
 };
 
 function annotateReading(reading, name, number) {
