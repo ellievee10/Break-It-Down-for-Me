@@ -64,7 +64,10 @@ nav button[aria-pressed=true]{background:var(--pink);color:var(--plum);border-co
 .card:is(:hover,:focus-visible) .flip-action{background:var(--cream)}
 .card:is(:hover,:focus-visible) .card-face{transform:translateY(-4px) rotate(-1deg);box-shadow:0 10px 26px #0009,0 0 0 2px var(--gold)}
 @keyframes deal{from{opacity:0;transform:translateY(12px) rotate(-3deg)}}
-footer{border-top:1px solid #edc68835}
+footer{border-top:1px solid #edc68835;gap:10px;flex-wrap:wrap}
+.credit{margin-top:22px;font-size:14px;color:var(--text)}
+.credit strong,footer strong{font-weight:600;color:var(--gold)}
+@media(max-width:760px){footer{flex-direction:column}}
 
 /* Reading */
 dialog{width:min(426px,92vw);padding:0;border:1px solid #ebd4ab;background:#fff8ec;color:#291d30;border-radius:13px;box-shadow:0 22px 80px #000b}
