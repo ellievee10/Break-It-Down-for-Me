@@ -1,4 +1,4 @@
-// Original wording lives in cards.js. These dated findings are a separate editorial layer.
+// Dated actions and outcomes are separate from the original 2024 text.
 const actions = {
   "paris": {
     "status": "done",
@@ -14,7 +14,7 @@ const actions = {
   "gas": {
     "status": "partial",
     "title": "Natural gas exports approved",
-    "text": "In May 2025 the Energy Department authorized liquefied natural gas exports from Port Arthur LNG Phase II. This documents one gas project, not a shift in every energy program.",
+    "text": "In May 2025 the Energy Department authorized liquefied natural gas exports from Port Arthur LNG Phase II.",
     "sources": [
       {
         "label": "Department of Energy",
@@ -25,7 +25,7 @@ const actions = {
   "cpb": {
     "status": "done",
     "title": "Congress canceled CPB funding",
-    "text": "President Trump signed the Rescissions Act on July 24, 2025. Congress canceled the Corporation for Public Broadcasting’s advance funding for fiscal years 2026 and 2027. The law did not order local stations to close.",
+    "text": "President Trump signed the Rescissions Act on July 24, 2025. Congress canceled the Corporation for Public Broadcasting’s advance funding for fiscal years 2026 and 2027.",
     "sources": [
       {
         "label": "Public Law 119-28, § 2(b)(20)",
@@ -36,7 +36,7 @@ const actions = {
   "snap": {
     "status": "done",
     "title": "SNAP work rules expanded",
-    "text": "The law signed on July 4, 2025 extended SNAP time limits to more adults, including some aged 55–64 and some parents whose youngest child is 14 or older. Exemptions apply. This change concerns SNAP, not school meal eligibility.",
+    "text": "The law signed on July 4, 2025 extended SNAP time limits to more adults, including some aged 55–64 and some parents whose youngest child is 14 or older. Exemptions apply.",
     "sources": [
       {
         "label": "Georgia Department of Human Services",
@@ -47,7 +47,7 @@ const actions = {
   "medicaid": {
     "status": "enacted",
     "title": "Medicaid work requirement enacted",
-    "text": "Congress enacted work requirements in 2025. In June 2026 CMS issued a rule requiring qualifying activities for certain adults. States generally must start by January 1, 2027. Exemptions include people with disabilities and caregivers of children under 14. The original prediction about automatic loss of coverage is too broad. The projected number at risk is not a count of lost coverage.",
+    "text": "Congress enacted work requirements in 2025. In June 2026 CMS issued a rule requiring qualifying activities for certain adults. States generally must start by January 1, 2027. Exemptions include people with disabilities and caregivers of children under 14.",
     "sources": [
       {
         "label": "Centers for Medicare & Medicaid Services",
@@ -62,7 +62,7 @@ const actions = {
   "education": {
     "status": "partial",
     "title": "Education agreements announced",
-    "text": "In November 2025 the Department of Education announced six agreements to share program administration with four other agencies. Those agreements did not abolish the department.",
+    "text": "In November 2025 the Department of Education announced six agreements to share program administration with four other agencies.",
     "sources": [
       {
         "label": "Department of Education",
@@ -84,7 +84,7 @@ const actions = {
   "bureau": {
     "status": "partial",
     "title": "Consumer oversight scaled back",
-    "text": "In January 2026 federal auditors documented stop-work orders, closed examinations and dismissed enforcement cases at the Consumer Financial Protection Bureau. These actions fell short of abolishing the agency.",
+    "text": "In January 2026 federal auditors documented stop-work orders, closed examinations and dismissed enforcement cases at the Consumer Financial Protection Bureau.",
     "sources": [
       {
         "label": "Government Accountability Office",
@@ -95,7 +95,7 @@ const actions = {
   "refugees": {
     "status": "partial",
     "title": "Refugee entry suspended with exceptions",
-    "text": "An executive order suspended entry through the U.S. Refugee Admissions Program starting January 27, 2025, with exceptions. It did not end all humanitarian protections.",
+    "text": "An executive order suspended entry through the U.S. Refugee Admissions Program starting January 27, 2025, with exceptions.",
     "sources": [
       {
         "label": "U.S. Citizenship and Immigration Services",
@@ -117,7 +117,7 @@ const actions = {
   "loans": {
     "status": "partial",
     "title": "SAVE repayment plan ended",
-    "text": "In 2026 a court approved a settlement between Missouri and the Education Department ending SAVE. This action did not end Public Service Loan Forgiveness.",
+    "text": "In 2026 a court approved a settlement between Missouri and the Education Department ending SAVE.",
     "sources": [
       {
         "label": "Department of Education",
@@ -128,7 +128,7 @@ const actions = {
   "dei": {
     "status": "partial",
     "title": "Federal DEI offices closed",
-    "text": "On January 24, 2025 the Consumer Product Safety Commission reported closing all its diversity, equity and inclusion offices and canceling related contracts. This example covers one federal agency.",
+    "text": "On January 24, 2025 the Consumer Product Safety Commission reported closing all its diversity, equity and inclusion offices and canceling related contracts.",
     "sources": [
       {
         "label": "Consumer Product Safety Commission",
@@ -150,7 +150,7 @@ const actions = {
   "workforce": {
     "status": "partial",
     "title": "Federal workers received dismissal notices",
-    "text": "Federal agencies fired probationary employees in 2025. Agencies later rescinded thousands of termination notices and placed many reinstated workers on leave. Initial firings do not establish a permanent job-loss total.",
+    "text": "Federal agencies fired probationary employees in 2025. Agencies later rescinded thousands of termination notices and placed many reinstated workers on leave.",
     "sources": [
       {
         "label": "Senate committee minority staff report, July 2025",
@@ -161,7 +161,7 @@ const actions = {
   "food": {
     "status": "observed",
     "title": "Grocery prices rose 3.1%",
-    "text": "From November 2025 to November 2026, U.S. grocery prices rose 3.1%. Food prices overall rose 3.4%. These figures measure changes in prices. They cannot tell us which policies caused them.",
+    "text": "From November 2025 to November 2026, U.S. grocery prices rose 3.1%. Food prices overall rose 3.4%.",
     "sources": [
       {
         "label": "Bureau of Labor Statistics · Dec 10, 2026",
@@ -172,7 +172,7 @@ const actions = {
   "ag2": {
     "status": "partial",
     "title": "USDA changed climate funding",
-    "text": "In 2025 USDA announced the cancellation of Partnerships for Climate-Smart Commodities. The decision concerned one program. It did not eliminate all funding for sustainable agriculture.",
+    "text": "In 2025 USDA announced the cancellation of Partnerships for Climate-Smart Commodities.",
     "sources": [
       {
         "label": "USDA",
@@ -180,32 +180,10 @@ const actions = {
       }
     ]
   },
-  "farm3": {
-    "status": "context",
-    "title": "Both support programs continued",
-    "text": "The 2025 law provided for 30 million additional base acres under Agriculture Risk Coverage and Price Loss Coverage. Both programs continued.",
-    "sources": [
-      {
-        "label": "Farm Service Agency",
-        "url": "https://www.fsa.usda.gov/resources/income-support/arc-plc"
-      }
-    ]
-  },
-  "insurance": {
-    "status": "context",
-    "title": "Crop insurance continued",
-    "text": "The 2025 law expanded coverage options and benefits for beginning farmers and ranchers. It did not eliminate federal crop insurance.",
-    "sources": [
-      {
-        "label": "USDA Risk Management Agency",
-        "url": "https://www.rma.usda.gov/policy-procedure/bulletins-memos/managers-bulletin/mgr-25-006-one-big-beautiful-bill-act-amendment"
-      }
-    ]
-  },
   "price": {
     "status": "partial",
     "title": "Local food purchasing funds cut",
-    "text": "In March 2025 Vermont received USDA termination notices for two agreements that supported local food purchases, including purchases by schools. This documents a loss of farm support in Vermont.",
+    "text": "In March 2025 Vermont received USDA termination notices for two agreements that supported local food purchases, including purchases by schools.",
     "sources": [
       {
         "label": "Vermont Agency of Agriculture",
@@ -216,7 +194,7 @@ const actions = {
   "head": {
     "status": "partial",
     "title": "Head Start funding withheld",
-    "text": "Federal auditors found that HHS withheld Head Start funds between January and April 2025. The interruption did not eliminate the program.",
+    "text": "Federal auditors found that HHS withheld Head Start funds between January and April 2025.",
     "sources": [
       {
         "label": "Government Accountability Office",
@@ -238,7 +216,7 @@ const actions = {
   "edu": {
     "status": "partial",
     "title": "Federal funding review ordered",
-    "text": "In January 2025 the president directed agencies to develop a strategy to stop federal support for specified teaching about race and gender in K–12 schools. The order did not itself impose a nationwide classroom ban.",
+    "text": "In January 2025 the president directed agencies to develop a strategy to stop federal support for specified teaching about race and gender in K–12 schools.",
     "sources": [
       {
         "label": "Executive Order 14190",
@@ -249,7 +227,7 @@ const actions = {
   "climate4": {
     "status": "partial",
     "title": "EPA research staff cuts announced",
-    "text": "In July 2025 EPA announced staffing cuts affecting its research office. That decision alone cannot establish the effects on food safety predicted here.",
+    "text": "In July 2025 EPA announced staffing cuts affecting its research office.",
     "sources": [
       {
         "label": "Environmental Protection Agency",
@@ -260,7 +238,7 @@ const actions = {
   "union2": {
     "status": "partial",
     "title": "VA moved to end union contracts",
-    "text": "In August 2025 VA announced it was terminating contracts covering most of its union bargaining units. That action concerned collective bargaining at one department, not a nationwide ban on forming unions.",
+    "text": "In August 2025 VA announced it was terminating contracts covering most of its union bargaining units.",
     "sources": [
       {
         "label": "Department of Veterans Affairs",
@@ -268,21 +246,10 @@ const actions = {
       }
     ]
   },
-  "overtime": {
-    "status": "context",
-    "title": "Earlier overtime threshold restored",
-    "text": "In May 2026 the Labor Department restored the 2019 salary thresholds for certain overtime exemptions in its regulations. A court had already struck down the 2024 increase. The amendment did not end overtime pay.",
-    "sources": [
-      {
-        "label": "Department of Labor",
-        "url": "https://www.dol.gov/index.php/newsroom/releases/whd/whd20260514"
-      }
-    ]
-  },
   "va": {
     "status": "partial",
     "title": "VA eased access to outside providers",
-    "text": "In May 2025 VA removed an extra review step for certain referrals to non-VA care. That expanded access to outside providers without closing the VA system.",
+    "text": "In May 2025 VA removed an extra review step for certain referrals to non-VA care.",
     "sources": [
       {
         "label": "Department of Veterans Affairs",
@@ -293,7 +260,7 @@ const actions = {
   "va2": {
     "status": "partial",
     "title": "VA limited some hormone care",
-    "text": "In March 2025 VA restricted hormone therapy for gender dysphoria, with exceptions for certain veterans already receiving care. This rule applies to VA care, not all federal programs.",
+    "text": "In March 2025 VA restricted hormone therapy for gender dysphoria, with exceptions for certain veterans already receiving care.",
     "sources": [
       {
         "label": "Department of Veterans Affairs",
@@ -330,7 +297,7 @@ const actions = {
   "fed": {
     "status": "partial",
     "title": "Career job protections changed",
-    "text": "In 2026 OPM finalized a rule removing certain dismissal procedures for designated policy roles. Those jobs remain career positions filled through merit hiring. The rule did not convert them to political appointments.",
+    "text": "In 2026 OPM finalized a rule removing certain dismissal procedures for designated policy roles. Those jobs remain career positions filled through merit hiring.",
     "sources": [
       {
         "label": "Office of Personnel Management",
@@ -341,7 +308,7 @@ const actions = {
   "med2": {
     "status": "partial",
     "title": "Medicare Advantage oversight reduced",
-    "text": "In April 2026 CMS finalized a rule for 2027 dropping certain requirements for Medicare Advantage committees, including annual health equity analyses. This rule did not make Medicare Advantage the default.",
+    "text": "In April 2026 CMS finalized a rule for 2027 dropping certain requirements for Medicare Advantage committees, including annual health equity analyses.",
     "sources": [
       {
         "label": "Centers for Medicare & Medicaid Services",
@@ -360,32 +327,10 @@ const actions = {
       }
     ]
   },
-  "tech": {
-    "status": "unverified",
-    "title": "FTC investigated platform restrictions",
-    "text": "In February 2025 the FTC opened an inquiry into how platforms restrict access and moderate content. Opening an inquiry does not establish that platforms were fined or punished for election fact-checks.",
-    "sources": [
-      {
-        "label": "Federal Trade Commission",
-        "url": "https://www.ftc.gov/news-events/news/press-releases/2025/02/federal-trade-commission-launches-inquiry-tech-censorship"
-      }
-    ]
-  },
-  "tech2": {
-    "status": "context",
-    "title": "Administration pursued a sale",
-    "text": "In September 2025 the president outlined a divestiture plan to keep TikTok operating in the U.S. That action pursued a change of ownership rather than a shutdown.",
-    "sources": [
-      {
-        "label": "White House",
-        "url": "https://www.whitehouse.gov/presidential-actions/2025/09/saving-tiktok-while-protecting-national-security/"
-      }
-    ]
-  },
   "food3": {
     "status": "partial",
     "title": "Automatic school meal access affected",
-    "text": "Children who lose SNAP can lose that route to automatic free school meals. Families may still qualify through an income application or another route. This is an indirect effect of SNAP changes. This did not prohibit future school meal programs.",
+    "text": "Children who lose SNAP can lose that route to automatic free school meals. Families may still qualify through an income application or another route. This is an indirect effect of SNAP changes.",
     "sources": [
       {
         "label": "Nebraska Department of Health and Human Services",
@@ -407,7 +352,7 @@ const actions = {
   "birth": {
     "status": "reversed",
     "title": "Family planning funding interrupted",
-    "text": "A March 2026 Senate letter documented a 2025 interruption to Title X clinic funding and its restoration by December 2025. This did not remove emergency contraception from the federal coverage mandate.",
+    "text": "A March 2026 Senate letter documented a 2025 interruption to Title X clinic funding and its restoration by December 2025.",
     "sources": [
       {
         "label": "Senator Shaheen’s office",
@@ -418,7 +363,7 @@ const actions = {
   "tax2": {
     "status": "done",
     "title": "Tax cuts for high earners enacted",
-    "text": "The 2025 tax law lowered taxes for high earners compared with previously scheduled rates. The Tax Policy Center estimated a 3.5% average increase in after-tax income for the top 1% in 2026. This estimate does not verify the dollar amounts on the card.",
+    "text": "The 2025 tax law lowered taxes for high earners compared with previously scheduled rates. The Tax Policy Center estimated a 3.5% average increase in after-tax income for the top 1% in 2026.",
     "sources": [
       {
         "label": "Tax Policy Center · March 2026",
@@ -426,21 +371,10 @@ const actions = {
       }
     ]
   },
-  "child": {
-    "status": "context",
-    "title": "The child tax credit increased",
-    "text": "IRS instructions for 2025 show the maximum credit rose to $2,200 per qualifying child. The predicted elimination did not occur under that law.",
-    "sources": [
-      {
-        "label": "Internal Revenue Service",
-        "url": "https://www.irs.gov/instructions/i1040s8"
-      }
-    ]
-  },
   "bank": {
     "status": "partial",
     "title": "Large bank capital rules eased",
-    "text": "In November 2025 regulators changed leverage requirements for the largest banking organizations and certain subsidiaries. This narrower change did not abolish bank supervision or deposit insurance. The rule does not establish that banks took more risks.",
+    "text": "In November 2025 regulators changed leverage requirements for the largest banking organizations and certain subsidiaries.",
     "sources": [
       {
         "label": "Federal Reserve",
@@ -451,7 +385,7 @@ const actions = {
   "pslf2": {
     "status": "reversed",
     "title": "Court blocked a narrower restriction",
-    "text": "The Education Department tried to exclude certain employers from Public Service Loan Forgiveness. A federal court vacated that rule in June 2026 and the administration later dropped its appeal. The program did not end.",
+    "text": "The Education Department tried to exclude certain employers from Public Service Loan Forgiveness. A federal court vacated that rule in June 2026 and the administration later dropped its appeal.",
     "sources": [
       {
         "label": "California Department of Justice",
@@ -462,7 +396,7 @@ const actions = {
   "doj4": {
     "status": "partial",
     "title": "Justice Department reorganized fraud cases",
-    "text": "In April 2026 the acting attorney general issued a memo creating a National Fraud Enforcement Division. This is one DOJ reorganization, not evidence that the FBI lost its independence.",
+    "text": "In April 2026 the acting attorney general issued a memo creating a National Fraud Enforcement Division.",
     "sources": [
       {
         "label": "Department of Justice",
@@ -473,7 +407,7 @@ const actions = {
   "dis": {
     "status": "partial",
     "title": "Title IX agreements narrowed",
-    "text": "In April 2026 the Education Department rescinded provisions of prior school civil rights agreements related to gender identity. The action affected specific agreements, not every federal protection.",
+    "text": "In April 2026 the Education Department rescinded provisions of prior school civil rights agreements related to gender identity.",
     "sources": [
       {
         "label": "Department of Education",
@@ -484,7 +418,7 @@ const actions = {
   "clim3": {
     "status": "partial",
     "title": "Climate assessment team dismissed",
-    "text": "In April 2025 the administration dismissed the authors and staff preparing the sixth National Climate Assessment. The dismissal disrupted that assessment but did not end all climate research.",
+    "text": "In April 2025 the administration dismissed the authors and staff preparing the sixth National Climate Assessment.",
     "sources": [
       {
         "label": "American Geophysical Union",
@@ -507,36 +441,10 @@ const actions = {
       }
     ]
   },
-  "parents": {
-    "status": "proposal",
-    "title": "Parents suing schools",
-    "text": "H.R. 6860 would let parents and eligible students sue over specific education rights. I found a bill referred to committee, not a new general right to sue schools. Existing federal privacy complaints follow a separate process.",
-    "sources": [
-      {
-        "label": "Congress · H.R. 6860",
-        "url": "https://www.govinfo.gov/app/details/BILLS-119hr6860ih"
-      },
-      {
-        "label": "Education Department · complaints",
-        "url": "https://studentprivacy.ed.gov/faq/how-may-parent-or-eligible-student-file-ferpa-complaint-department-education"
-      }
-    ]
-  },
-  "subsidies": {
-    "status": "context",
-    "title": "New farm payments",
-    "text": "USDA announced $11 billion in one-time Farmer Bridge Assistance payments. Other cuts on this card do not amount to an end to farm subsidies.",
-    "sources": [
-      {
-        "label": "USDA · Farmer Bridge Assistance",
-        "url": "https://www.fsa.usda.gov/resources/income-support/farmer-bridge-assistance-fba-program"
-      }
-    ]
-  },
   "staff": {
     "status": "observed",
     "title": "Farm Service Agency staffing fell",
-    "text": "GAO counted 3,374 Farm Service Agency staff in December 2024 and 2,684 in March 2026, down 20.5%. Those figures measure staffing, not crop insurance coverage.",
+    "text": "GAO counted 3,374 Farm Service Agency staff in December 2024 and 2,684 in March 2026, down 20.5%.",
     "sources": [
       {
         "label": "GAO · staffing table",
@@ -544,36 +452,10 @@ const actions = {
       }
     ]
   },
-  "easement": {
-    "status": "context",
-    "title": "Conservation easements continued",
-    "text": "USDA’s New Mexico office accepted conservation easement applications for a December 2026 deadline. That contradicts nationwide elimination, though individual funding levels can change.",
-    "sources": [
-      {
-        "label": "USDA · conservation easements",
-        "url": "https://www.nrcs.usda.gov/state-offices/new-mexico/news/nrcs-new-mexico-announces-december-18th-application-deadline-for"
-      }
-    ]
-  },
-  "trade": {
-    "status": "context",
-    "title": "Both export programs continued",
-    "text": "USDA still lists Market Access and Foreign Market Development, including a 2026 application cycle. The review found no repeal of either program.",
-    "sources": [
-      {
-        "label": "USDA · Market Access",
-        "url": "https://fas.usda.gov/programs/market-access-program-map"
-      },
-      {
-        "label": "USDA · Foreign Market Development",
-        "url": "https://fas.usda.gov/programs/foreign-market-development-program-fmd"
-      }
-    ]
-  },
   "speech": {
     "status": "partial",
     "title": "Orders targeting law firms challenged",
-    "text": "In 2025 the president issued orders targeting specific law firms. The firms challenged them on First Amendment grounds. This dispute concerns retaliation for legal advocacy, not a general speech ban.",
+    "text": "In 2025 the president issued orders targeting specific law firms. The firms challenged them on First Amendment grounds.",
     "sources": [
       {
         "label": "California DOJ · litigation",
@@ -583,20 +465,12 @@ const actions = {
   },
   "adult": {
     "status": "limited",
-    "title": "Texas age checks upheld, no federal ban",
-    "text": "Texas enacted age checks for covered sites in 2023. The U.S. Supreme Court upheld them in June 2025. Adults can still access the sites after verification. The federal obscenity bill S. 1671 remained a proposal. No nationwide ban on lawful adult pornography was enacted.",
+    "title": "Texas age checks upheld",
+    "text": "Texas enacted age checks for covered sites in 2023. The U.S. Supreme Court upheld them in June 2025. Adults can still access the sites after verification.",
     "sources": [
       {
         "label": "Supreme Court · Free Speech Coalition v. Paxton",
         "url": "https://www.supremecourt.gov/opinions/24pdf/23-1122_3e04.pdf"
-      },
-      {
-        "label": "Congress · S. 1671",
-        "url": "https://www.govinfo.gov/app/details/BILLS-119s1671is"
-      },
-      {
-        "label": "LegiScan · bill history",
-        "url": "https://legiscan.com/US/bill/SB1671/2025"
       }
     ]
   },
@@ -608,84 +482,6 @@ const actions = {
       {
         "label": "EPA · dicamba registrations",
         "url": "https://www.epa.gov/ingredients-used-pesticide-products/registration-dicamba-use-dicamba-tolerant-crops"
-      }
-    ]
-  },
-  "safety": {
-    "status": "unverified",
-    "title": "Food safety risks",
-    "text": "GAO documented long-standing FDA staffing and inspection challenges. That evidence does not establish a new policy reducing all inspections or an increase in foodborne illness caused by staffing cuts.",
-    "sources": [
-      {
-        "label": "GAO · FDA oversight",
-        "url": "https://www.gao.gov/blog/overseeing-food-and-drug-safety-getting-harder-fda"
-      }
-    ]
-  },
-  "kidswork": {
-    "status": "unverified",
-    "title": "Hazardous work by minors",
-    "text": "Federal rules still prohibit 16- and 17-year-olds from many hazardous nonfarm occupations, with specific exceptions. The review could not verify a broad federal change permitting this work. State rules and farm work differ.",
-    "sources": [
-      {
-        "label": "Labor Department · ages 16–17",
-        "url": "https://www.dol.gov/agencies/whd/youthrules/young-workers/non-ag-16-17"
-      },
-      {
-        "label": "Labor Department · nonfarm occupations",
-        "url": "https://www.dol.gov/agencies/whd/fact-sheets/43-child-labor-non-agriculture"
-      }
-    ]
-  },
-  "disability": {
-    "status": "unverified",
-    "title": "Veterans’ disability compensation",
-    "text": "VA continues to publish disability pay rates by disability rating and family circumstances. The review found no general cut to disability compensation matching this prediction. Changes to particular health services are separate.",
-    "sources": [
-      {
-        "label": "VA · compensation rates",
-        "url": "https://www.va.gov/disability/compensation-rates/veteran-rates/"
-      }
-    ]
-  },
-  "load": {
-    "status": "unverified",
-    "title": "Patient loads and delays",
-    "text": "GAO found problems tracking VA appointments and wait times. The review found no national evidence that providers now see three times as many patients per day.",
-    "sources": [
-      {
-        "label": "GAO · June 2026",
-        "url": "https://www.gao.gov/products/gao-26-109213"
-      }
-    ]
-  },
-  "politics": {
-    "status": "unverified",
-    "title": "Staff changes and motive",
-    "text": "VA reported staff losses through retirements, resignations and attrition. That does not establish that experienced employees were reassigned for political control.",
-    "sources": [
-      {
-        "label": "VA · July 2025 staffing",
-        "url": "https://news.va.gov/press-room/va-to-reduce-staff-by-nearly-30k-by-end-of-fy2025/"
-      },
-      {
-        "label": "VA · December 2026",
-        "url": "https://news.va.gov/press-room/va-leadership-change-under-vha-reorganization/"
-      }
-    ]
-  },
-  "service": {
-    "status": "context",
-    "title": "Care beyond service-connected conditions",
-    "text": "VA continues to cover some care for conditions unrelated to military service. Eligibility and copays vary. The review found no blanket service-only restriction.",
-    "sources": [
-      {
-        "label": "VA · 2026 copays",
-        "url": "https://www.va.gov/health-care/copay-rates/"
-      },
-      {
-        "label": "VA · eligibility for free care",
-        "url": "https://www.va.gov/resources/can-i-get-free-health-care-and-prescriptions-as-a-veteran/"
       }
     ]
   },
@@ -715,159 +511,10 @@ const actions = {
       }
     ]
   },
-  "financial": {
-    "status": "unverified",
-    "title": "Financial penalties for citizens",
-    "text": "The review could not verify a new general penalty on U.S. citizens. Certain immigration sponsors already accept specific financial obligations when they sign an affidavit of support. Those obligations are narrower than the claim here.",
-    "sources": [
-      {
-        "label": "USCIS · affidavit of support",
-        "url": "https://www.uscis.gov/green-card/green-card-processes-and-procedures/affidavit-of-support"
-      }
-    ]
-  },
-  "dream": {
-    "status": "context",
-    "title": "DACA renewals continued",
-    "text": "USCIS continued processing renewals under court orders. DACA defers removal but does not grant lawful immigration status. The review found no single federal action terminating protection for 500,000 people as described.",
-    "sources": [
-      {
-        "label": "USCIS · DACA renewals",
-        "url": "https://www.uscis.gov/i-821d"
-      },
-      {
-        "label": "USCIS · DACA questions",
-        "url": "https://www.uscis.gov/humanitarian/humanitarian-parole/frequently-asked-questions"
-      }
-    ]
-  },
-  "temporary": {
-    "status": "context",
-    "title": "Temporary worker visas",
-    "text": "The H-2A agricultural program continued. DHS and Labor raised the H-2B cap by up to 64,716 additional visas for fiscal 2026. This does not support a general reduction in both programs or the predicted industry losses. Visa allocations do not establish the predicted effects on industry.",
-    "sources": [
-      {
-        "label": "Labor Department · H-2A",
-        "url": "https://flag.dol.gov/sites/default/files/2026-01/AEWR%20Archive%20Range%20Occupations%20Update%201.20.26.pdf#page=1"
-      },
-      {
-        "label": "USCIS · H-2B",
-        "url": "https://www.uscis.gov/working-in-the-united-states/temporary-workers/h-2b-non-agricultural-workers/temporary-increase-in-h-2b-nonimmigrant-visas-for-fy-2027"
-      }
-    ]
-  },
-  "blocks": {
-    "status": "context",
-    "title": "Medicaid financing",
-    "text": "The federal government still matches a share of state Medicaid spending. The 2025 law changed eligibility and financing, but did not replace that system with nationwide block grants. The 2017 estimate describes an earlier proposal.",
-    "sources": [
-      {
-        "label": "Medicaid.gov · federal matching",
-        "url": "https://www.medicaid.gov/medicaid/financial-management"
-      },
-      {
-        "label": "KFF · 2025 law",
-        "url": "https://www.kff.org/elections/midterm-election-update-medicaid-changes/"
-      }
-    ]
-  },
-  "retire": {
-    "status": "context",
-    "title": "Retirement age unchanged",
-    "text": "Social Security’s full retirement age remains 67 for people born in 1960 or later. The scheduled increase for earlier birth years predates this administration. The review found no new increase matching this prediction.",
-    "sources": [
-      {
-        "label": "Social Security · birth-year table",
-        "url": "https://www.ssa.gov/oact/ProgData/nra.html"
-      },
-      {
-        "label": "Social Security · 2026",
-        "url": "https://www.ssa.gov/faqs/en/questions/KA-01885.html"
-      }
-    ]
-  },
-  "dhsagency": {
-    "status": "context",
-    "title": "Homeland Security continued",
-    "text": "Congress funded the Department of Homeland Security in 2026. The department and TSA continued operating. The review found no law abolishing DHS.",
-    "sources": [
-      {
-        "label": "Congress · Public Law 119-86",
-        "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ86/pdf/PLAW-119publ86.pdf#page=8"
-      }
-    ]
-  },
-  "screen": {
-    "status": "proposal",
-    "title": "Airport screening proposal",
-    "text": "The administration proposed requiring some smaller airports to use private screeners. Senate hearing materials distinguish this proposal from the existing voluntary partnership program. The review found no nationwide privatization of TSA.",
-    "sources": [
-      {
-        "label": "Senate hearing · screening proposal",
-        "url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg65530/pdf/CHRG-119shrg65530.pdf#page=39"
-      },
-      {
-        "label": "Congress · 2026 funding",
-        "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ86/pdf/PLAW-119publ86.pdf#page=8"
-      }
-    ]
-  },
-  "advantage": {
-    "status": "context",
-    "title": "Medicare enrollment still offers a choice",
-    "text": "Medicare continues to describe Original Medicare and Medicare Advantage as alternatives. The review found no nationwide change automatically placing everyone into Medicare Advantage.",
-    "sources": [
-      {
-        "label": "Medicare · coverage choices",
-        "url": "https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options"
-      }
-    ]
-  },
-  "costs": {
-    "status": "context",
-    "title": "Costs and doctors depend on the plan",
-    "text": "Medicare Advantage plans may limit networks and charge different amounts for out-of-network care. They also have annual limits on certain costs. The prediction of a universal cost increase is unverified.",
-    "sources": [
-      {
-        "label": "Medicare · compare coverage",
-        "url": "https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage"
-      }
-    ]
-  },
-  "limits": {
-    "status": "unverified",
-    "title": "No nationwide lifetime cap verified",
-    "text": "Medicaid still covers eligible nursing facility care. States can limit enrollment or spending under particular home-care waivers. Those limits differ from a national lifetime cap on Medicaid benefits.",
-    "sources": [
-      {
-        "label": "Medicaid · nursing facilities",
-        "url": "https://www.medicaid.gov/medicaid/long-term-services-supports/institutional-long-term-care/nursing-facilities"
-      },
-      {
-        "label": "KFF · 2026 home care policies",
-        "url": "https://www.kff.org/medicaid/states-management-of-medicaid-home-care-spending-in-2026/"
-      }
-    ]
-  },
-  "platform": {
-    "status": "proposal",
-    "title": "Section 230 remains in federal law",
-    "text": "S. 3546 proposed repealing Section 230. The U.S. Code still includes its protections for hosting third-party content. The review found no enacted repeal or general new liability rule matching the card.",
-    "sources": [
-      {
-        "label": "U.S. Code · 47 USC 230",
-        "url": "https://uscode.house.gov/us/usc/t47/s230/"
-      },
-      {
-        "label": "Congress · S. 3546",
-        "url": "https://www.govinfo.gov/app/details/BILLS-119s3546is"
-      }
-    ]
-  },
   "stations": {
     "status": "partial",
     "title": "Public media lost services",
-    "text": "CPB voted to dissolve in January 2026. Some stations cut services. For example, WEIU-TV ended over-the-air broadcasts. The review found no evidence that all 1,500-plus stations closed.",
+    "text": "CPB voted to dissolve in January 2026. Some stations cut services. For example, WEIU-TV ended over-the-air broadcasts.",
     "sources": [
       {
         "label": "Current · CPB vote",
@@ -879,143 +526,10 @@ const actions = {
       }
     ]
   },
-  "family": {
-    "status": "unverified",
-    "title": "Child abuse funds and marriage programs",
-    "text": "Federal records describe child abuse prevention grants and a separate marriage and fatherhood grant program. The review could not verify a federal transfer of child abuse prevention funds to marriage promotion.",
-    "sources": [
-      {
-        "label": "HHS · child abuse prevention grants",
-        "url": "https://acf.gov/sites/default/files/documents/acyfcb93590community_based_child_abuse_prevention_grants_states_and_0.pdf#page=1"
-      },
-      {
-        "label": "HHS · marriage and fatherhood grants",
-        "url": "https://acf.gov/sites/default/files/documents/opre/Healthy%20Marriage%20and%20Responsible%20Fatherhood%20%28Snapshot%29-508.pdf#page=1"
-      }
-    ]
-  },
-  "divorce": {
-    "status": "proposal",
-    "title": "State divorce proposals",
-    "text": "Legislators in several states have debated restricting no-fault divorce. Divorce grounds depend on state law. The review found no federal enactment ending no-fault divorce nationwide.",
-    "sources": [
-      {
-        "label": "Stateline · September 2026",
-        "url": "https://stateline.org/2026/09/11/divorce-becomes-next-battleground-as-states-debate-family-values/"
-      }
-    ]
-  },
-  "national": {
-    "status": "context",
-    "title": "No nationwide abortion ban verified",
-    "text": "State laws continue to differ. Several states have bans or early gestational limits, but The review found no federal action imposing the nationwide ban described here.",
-    "sources": [
-      {
-        "label": "KFF · state abortion policies",
-        "url": "https://www.kff.org/womens-health-policy/abortion-in-the-u-s-dashboard/"
-      }
-    ]
-  },
-  "medication": {
-    "status": "context",
-    "title": "FDA approval remains in place",
-    "text": "FDA still lists mifepristone as approved for medication abortion through ten weeks under its prescribing conditions. A safety review or lawsuit does not revoke approval.",
-    "sources": [
-      {
-        "label": "FDA · mifepristone",
-        "url": "https://www.fda.gov/drugs/postmarket-drug-safety-information-patients-and-providers/questions-and-answers-mifepristone-medical-termination-pregnancy-through-ten-weeks-gestation"
-      }
-    ]
-  },
-  "mail": {
-    "status": "context",
-    "title": "Federal mailing rules",
-    "text": "FDA permits certified pharmacies to ship mifepristone under federal conditions. In May 2026 the Supreme Court left the existing rules in place during litigation. The review found no nationwide Comstock Act mailing ban as described. State restrictions vary.",
-    "sources": [
-      {
-        "label": "FDA · pharmacy requirements",
-        "url": "https://www.fda.gov/drugs/postmarket-drug-safety-information-patients-and-providers/questions-and-answers-mifepristone-medical-termination-pregnancy-through-ten-weeks-gestation"
-      },
-      {
-        "label": "KFF · court action",
-        "url": "https://www.kff.org/quick-insights/supreme-court-leaves-mifepristone-access-unchanged-for-now/"
-      }
-    ]
-  },
-  "reporting": {
-    "status": "context",
-    "title": "CDC reporting is voluntary",
-    "text": "CDC describes voluntary reporting of aggregate data by jurisdictions. The review found no nationwide requirement that every state report every individual abortion to the federal government.",
-    "sources": [
-      {
-        "label": "CDC · abortion surveillance",
-        "url": "https://www.cdc.gov/reproductive-health/data-statistics/abortion-surveillance-system.html"
-      }
-    ]
-  },
-  "pill": {
-    "status": "context",
-    "title": "Emergency contraception remains listed",
-    "text": "Federal preventive care guidelines still include ulipristal acetate and levonorgestrel. The review found no removal of the emergency contraceptive described here. Coverage exceptions can apply.",
-    "sources": [
-      {
-        "label": "HRSA · preventive services",
-        "url": "https://www.hrsa.gov/womens-guidelines"
-      }
-    ]
-  },
-  "premium": {
-    "status": "context",
-    "title": "Employer health coverage",
-    "text": "The IRS continues to exclude qualifying employer contributions for health coverage from taxable income. Reporting the value on a W-2 does not itself create a tax.",
-    "sources": [
-      {
-        "label": "IRS · employer coverage",
-        "url": "https://www.irs.gov/affordable-care-act/form-w-2-reporting-of-employer-sponsored-health-coverage"
-      }
-    ]
-  },
-  "examples": {
-    "status": "unverified",
-    "title": "Household tax examples",
-    "text": "The dollar figures on this card were projections. The Tax Policy Center estimates average tax reductions across income groups under the 2025 law compared with earlier scheduled rates. The review could not verify either dollar amount as a general result for the families described.",
-    "sources": [
-      {
-        "label": "Tax Policy Center · table 5",
-        "url": "https://taxpolicycenter.org/sites/default/files/2026-03/OBBBA_Preliminary_Assessment_2026-03-23.pdf#page=27"
-      }
-    ]
-  },
-  "jobs": {
-    "status": "unverified",
-    "title": "Jobs and GDP forecast",
-    "text": "The projected 8.7 million job losses are not an enacted policy or a verified count. BLS reported average monthly payroll gains of 67,000 in the year before November 2026. BEA’s second estimate showed real GDP growing at a 4.3% annual rate in the third quarter. Neither measure isolates policy effects.",
-    "sources": [
-      {
-        "label": "BLS · November payrolls",
-        "url": "https://www.bls.gov/opub/ted/2026/payroll-employment-essentially-unchanged-in-november-2026.htm"
-      },
-      {
-        "label": "BEA · third quarter 2026",
-        "url": "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026/"
-      }
-    ]
-  },
-  "deposits": {
-    "status": "context",
-    "title": "Deposit insurance continues",
-    "text": "FDIC insurance still covers eligible deposits at insured banks, generally up to $250,000 per depositor, per insured bank, per ownership category.",
-    "sources": [
-      {
-        "label": "FDIC · deposit coverage",
-        "url": "https://www.fdic.gov/deposit-insurance/deposit-insurance-glance-brochure-english.pdf#page=2"
-      }
-    ]
-  },
   "power": {
     "status": "partial",
     "title": "White House oversight expanded",
-    "text": "A February 2025 order required more White House review of independent regulatory agencies’ significant rules. This is a specific expansion of presidential oversight. It does not establish that all constitutional checks ended.",
+    "text": "A February 2025 order required more White House review of independent regulatory agencies’ significant rules.",
     "sources": [
       {
         "label": "White House · agency oversight",
@@ -1023,21 +537,10 @@ const actions = {
       }
     ]
   },
-  "independence": {
-    "status": "unverified",
-    "title": "DOJ and FBI independence",
-    "text": "In February 2025 the attorney general created a working group to review earlier enforcement activity. The memo documents a change in priorities. It cannot establish the broader claim that independent judgment ended at DOJ and the FBI.",
-    "sources": [
-      {
-        "label": "Justice Department · February 2025",
-        "url": "https://www.justice.gov/ag/media/1388506/dl#page=1"
-      }
-    ]
-  },
   "universities": {
     "status": "reversed",
     "title": "Education DEI guidance challenged",
-    "text": "The Education Department issued anti-DEI guidance for schools and colleges. A federal court blocked enforcement in April 2025. The review found no nationwide elimination of all university DEI programs.",
+    "text": "The Education Department issued anti-DEI guidance for schools and colleges. A federal court blocked enforcement in April 2025.",
     "sources": [
       {
         "label": "Education Department · injunction notice",
@@ -1048,7 +551,7 @@ const actions = {
   "names": {
     "status": "partial",
     "title": "Federal action on student records",
-    "text": "The Education Department investigated schools over parental access to information about names and pronouns. These actions did not require every educator nationwide to use a student’s birth name and pronouns.",
+    "text": "The Education Department investigated schools over parental access to information about names and pronouns.",
     "sources": [
       {
         "label": "Education Department · resolution agreement",
@@ -1060,92 +563,10 @@ const actions = {
       }
     ]
   },
-  "same": {
-    "status": "context",
-    "title": "Marriage recognition remains protected",
-    "text": "Federal law continues to require interstate recognition of valid marriages without discrimination based on sex. The review found no federal ban on same-sex marriage.",
-    "sources": [
-      {
-        "label": "U.S. Code · 28 USC 1738C",
-        "url": "https://www.law.cornell.edu/uscode/text/28/1738C"
-      }
-    ]
-  },
-  "forecast": {
-    "status": "context",
-    "title": "Public weather forecasts continue",
-    "text": "The National Weather Service still provides forecasts and warnings to the public. The continued operation of this NOAA service does not support a complete transfer of forecasting to private companies or abolition of NOAA.",
-    "sources": [
-      {
-        "label": "National Weather Service · mission",
-        "url": "https://www.weather.gov/about/"
-      },
-      {
-        "label": "NWS · public forecast system",
-        "url": "https://www.weather.gov/media/lwx/NewNWSPages.pdf#page=1"
-      }
-    ]
-  },
-  "preventive": {
-    "status": "context",
-    "title": "Preventive benefits",
-    "text": "Most plans still cover specified in-network preventive services without cost sharing, including recommended immunizations and covered contraception. Exceptions apply. The review found no general federal requirement to charge patients for all these services.",
-    "sources": [
-      {
-        "label": "HealthCare.gov · preventive care",
-        "url": "https://www.healthcare.gov/Coverage/Preventive-Care-Benefits/"
-      },
-      {
-        "label": "HealthCare.gov · vaccinations",
-        "url": "https://www.healthcare.gov/preventive-care-adults/"
-      },
-      {
-        "label": "HealthCare.gov · birth control",
-        "url": "https://www.healthcare.gov/coverage/birth-control-benefits/"
-      }
-    ]
-  },
-  "aca": {
-    "status": "context",
-    "title": "Marketplace protections continue",
-    "text": "Federal law still bars pre-existing condition exclusions in ACA Marketplace plans. Enforcement changes for short-term plans are separate.",
-    "sources": [
-      {
-        "label": "HealthCare.gov · pre-existing conditions",
-        "url": "https://www.healthcare.gov/coverage/pre-existing-conditions/"
-      },
-      {
-        "label": "U.S. Code · 42 USC 300gg-3",
-        "url": "https://www.law.cornell.edu/uscode/text/42/300gg-3"
-      }
-    ]
-  },
-  "innovation": {
-    "status": "unverified",
-    "title": "Innovation is a prediction",
-    "text": "Patent research documents contributions by immigrant inventors. It does not establish that the visa changes ended innovation or quantify their effect on it.",
-    "sources": [
-      {
-        "label": "U.S. Patent and Trademark Office",
-        "url": "https://www.uspto.gov/sites/default/files/documents/oce-dh-immigrant-inventor.pdf#page=3"
-      }
-    ]
-  },
-  "networks": {
-    "status": "context",
-    "title": "Provider networks vary",
-    "text": "Medicare Advantage plans can restrict the use of out-of-network doctors or charge more. Network limits already existed and do not establish a new default enrollment policy.",
-    "sources": [
-      {
-        "label": "Medicare · provider networks",
-        "url": "https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage"
-      }
-    ]
-  },
   "broadcast": {
     "status": "observed",
     "title": "CPB voted to dissolve",
-    "text": "In January 2026 the Corporation for Public Broadcasting board voted to dissolve the organization. Individual broadcasters operate separately. The vote did not end all public radio or television.",
+    "text": "In January 2026 the Corporation for Public Broadcasting board voted to dissolve the organization.",
     "sources": [
       {
         "label": "Current · January 2026",
@@ -1156,7 +577,7 @@ const actions = {
   "clean": {
     "status": "partial",
     "title": "Clean energy awards canceled",
-    "text": "On May 30, 2025 the Energy Department announced it was ending 24 clean energy demonstration awards worth more than $3.7 billion. This was a targeted funding decision.",
+    "text": "On May 30, 2025 the Energy Department announced it was ending 24 clean energy demonstration awards worth more than $3.7 billion.",
     "sources": [
       {
         "label": "Department of Energy",
@@ -1164,21 +585,10 @@ const actions = {
       }
     ]
   },
-  "vha": {
-    "status": "context",
-    "title": "VA consolidated its regional networks",
-    "text": "On December 17, 2026 VA reported that it consolidated 18 regional networks into five. VA said that this reorganization did not change staffing or operations at its hospitals and clinics.",
-    "sources": [
-      {
-        "label": "VA · December 2026",
-        "url": "https://news.va.gov/press-room/va-leadership-change-under-vha-reorganization/"
-      }
-    ]
-  },
   "fbi": {
     "status": "done",
     "title": "FBI headquarters reorganized",
-    "text": "In its fiscal 2027 budget summary, the FBI reported consolidating headquarters functions and redirecting over 1,500 positions. This documents reorganization, not the motives attributed to it.",
+    "text": "In its fiscal 2027 budget summary, the FBI reported consolidating headquarters functions and redirecting over 1,500 positions.",
     "sources": [
       {
         "label": "Justice Department · FBI budget summary",
@@ -1189,28 +599,16 @@ const actions = {
   "emissions": {
     "status": "partial",
     "title": "Vehicle emissions rule issued",
-    "text": "EPA published a rule in February 2026 rescinding its greenhouse gas endangerment finding and federal vehicle greenhouse gas standards. Issuing that rule does not by itself measure subsequent pollution.",
+    "text": "EPA published a rule in February 2026 rescinding its greenhouse gas endangerment finding and federal vehicle greenhouse gas standards.",
     "sources": [
       {
         "label": "EPA · final rule",
         "url": "https://www.epa.gov/regulations-emissions-vehicles-and-engines/final-rule-rescission-greenhouse-gas-endangerment"
       }
     ]
-  },
-  "estimate5": {
-    "status": "unverified",
-    "title": "The $325,000 estimate",
-    "text": "The cited study estimates changes by income group. It does not establish a $325,000 tax cut for every married couple with two children earning $5 million. Household taxes depend on other details.",
-    "sources": [
-      {
-        "label": "Tax Policy Center · table 5",
-        "url": "https://taxpolicycenter.org/sites/default/files/2026-03/OBBBA_Preliminary_Assessment_2026-03-23.pdf#page=27"
-      }
-    ]
   }
 };
 
-// Card, one-based page number, then the exact phrase for each note.
 const actionMatches = {
   "High Priestess": {
     "1": {
@@ -1220,8 +618,7 @@ const actionMatches = {
     },
     "2": {
       "education": "Abolish the Department of Education",
-      "school": "school choice",
-      "parents": "sue schools"
+      "school": "school choice"
     },
     "3": {
       "edu": "what local schools can teach",
@@ -1236,7 +633,6 @@ const actionMatches = {
       "bureau": "Consumer Financial Protection Bureau",
       "union2": "workers less power",
       "speech": "restricting free speech",
-      "safety": "public safety",
       "emissions": "corporate pollution"
     },
     "2": {
@@ -1246,16 +642,13 @@ const actionMatches = {
       "bureau": "Consumer Financial Protection Bureau"
     },
     "4": {
-      "union2": "forming unions",
-      "overtime": "overtime pay",
-      "kidswork": "child labor"
+      "union2": "forming unions"
     },
     "5": {
       "price": "small and medium sized farms",
       "climate4": "EPA",
       "staff": "USDA",
-      "pesticide": "pesticides, chemicals",
-      "safety": "food supply"
+      "pesticide": "pesticides, chemicals"
     }
   },
   "The World": {
@@ -1267,15 +660,10 @@ const actionMatches = {
     "2": {
       "refugees": "Humanitarian protection",
       "visa": "legal immigration",
-      "h1b": "highly skilled experts",
-      "temporary": "Welcoming workers",
-      "innovation": "Innovation through diversity"
+      "h1b": "highly skilled experts"
     },
     "3": {
-      "biometric": "privacy",
-      "financial": "financially penalize",
-      "dream": "500,000 Dreamers",
-      "temporary": "H-2A and H-2B temporary worker visas"
+      "biometric": "privacy"
     }
   },
   "The Hanged Man": {
@@ -1283,19 +671,13 @@ const actionMatches = {
       "medicaid": "work requirements for Medicaid",
       "food3": "benefits for children",
       "head": "educational benefits",
-      "blocks": "block grants",
-      "retire": "retirement age",
       "snap": "cutting food"
     },
-    "2": {
-      "blocks": "block grant model"
-    },
+    "2": {},
     "3": {
       "medicaid": "work requirement for Medicaid"
     },
-    "4": {
-      "retire": "retirement age"
-    },
+    "4": {},
     "5": {
       "head": "Head Start program"
     }
@@ -1305,12 +687,8 @@ const actionMatches = {
       "snap": "SNAP benefits",
       "food3": "free school meal programs"
     },
-    "2": {
-      "family": "marriage-promotion programming"
-    },
-    "3": {
-      "kidswork": "dangerous conditions"
-    },
+    "2": {},
+    "3": {},
     "4": {
       "education": "of Education",
       "head": "Head Start program",
@@ -1329,36 +707,21 @@ const actionMatches = {
     }
   },
   "The Lovers": {
-    "1": {
-      "divorce": "no-fault divorce",
-      "family": "marriage-promotion programming"
-    },
-    "2": {
-      "divorce": "no-fault divorce"
-    },
+    "1": {},
+    "2": {},
     "3": {
       "snap": "SNAP benefits",
-      "food3": "free school meal programs",
-      "family": "marriage-promotion programming"
+      "food3": "free school meal programs"
     }
   },
   "The Empress": {
     "1": {
       "abort3": "federal funds for abortion healthcare coverage",
-      "birth": "contraception access",
-      "national": "ban abortion nationwide",
-      "medication": "mifepristone",
-      "mail": "150-year-old law"
+      "birth": "contraception access"
     },
-    "2": {
-      "national": "national abortion ban",
-      "medication": "mifepristone",
-      "mail": "Comstock Act",
-      "reporting": "report all abortions"
-    },
+    "2": {},
     "3": {
-      "birth": "contraception access",
-      "pill": "week-after-pill"
+      "birth": "contraception access"
     },
     "4": {
       "emergency": "Emergency Medical Treatment & Active Labor Act"
@@ -1366,23 +729,14 @@ const actionMatches = {
   },
   "The Wheel of Fortune": {
     "1": {
-      "tax2": "tax cuts for high-income earners",
-      "child": "child tax credits",
-      "examples": "middle-class families"
+      "tax2": "tax cuts for high-income earners"
     },
     "2": {
-      "overtime": "paying overtime",
-      "bank": "financial market risk-taking",
-      "jobs": "decline in GDP"
+      "bank": "financial market risk-taking"
     },
-    "3": {
-      "premium": "tax on health insurance",
-      "examples": "$2600/year",
-      "estimate5": "$325,000 tax cut"
-    },
+    "3": {},
     "4": {
-      "bank": "bank regulation and supervision",
-      "deposits": "FDIC protection"
+      "bank": "bank regulation and supervision"
     },
     "5": {
       "loans": "loan forgiveness efforts",
@@ -1393,20 +747,15 @@ const actionMatches = {
     "1": {
       "education": "Department of Education",
       "doj4": "DOJ",
-      "dhsagency": "Homeland Security",
       "fbi": "FBI"
     },
     "2": {
       "workforce": "Fire tens of thousands of civil servants",
-      "power": "checks and balances",
-      "independence": "FBI and the Department of Justice"
+      "power": "checks and balances"
     },
     "3": {
       "education": "Dept. of Education",
-      "bureau": "Consumer Financial Protection Bureau",
-      "dhsagency": "Dept. of Homeland Security",
-      "forecast": "NOAA",
-      "screen": "TSA"
+      "bureau": "Consumer Financial Protection Bureau"
     }
   },
   "The Moon": {
@@ -1418,8 +767,7 @@ const actionMatches = {
     "2": {
       "dei": "DEI programs in government",
       "dis": "gender identity",
-      "universities": "universities",
-      "same": "same-sex marriage"
+      "universities": "universities"
     },
     "3": {
       "military": "ban on transgender Americans serving in the military",
@@ -1440,101 +788,58 @@ const actionMatches = {
       "ag2": "focus on sustainability",
       "clean": "green energy sources"
     },
-    "3": {
-      "forecast": "privatize weather forecasts"
-    }
+    "3": {}
   },
   "The Hierophant": {
     "1": {
-      "ag2": "sustainable agriculture",
-      "insurance": "Federal Crop Insurance program",
-      "subsidies": "cut farm subsidies"
+      "ag2": "sustainable agriculture"
     },
     "2": {
       "food": "Higher Food Prices",
-      "farm3": "Agriculture Risk and Price Loss Coverage",
-      "insurance": "Federal Crop Insurance program",
-      "staff": "Farm Service Agency",
-      "easement": "Conservation and Easement programs",
-      "trade": "Foreign Market Development"
+      "staff": "Farm Service Agency"
     }
   },
   "Strength": {
     "1": {
-      "va2": "health",
-      "disability": "disability benefits",
-      "load": "overcrowding",
-      "politics": "political control"
+      "va2": "health"
     },
     "2": {
-      "va2": "health",
-      "disability": "disability benefits",
-      "vha": "dismantling the VHA"
+      "va2": "health"
     },
     "3": {
-      "va": "privatization of care",
-      "load": "3x the patients each day",
-      "politics": "political control",
-      "service": "service-connected conditions",
-      "vha": "Closure of VHA facilities"
+      "va": "privatization of care"
     }
   },
   "The Emperor": {
-    "1": {
-      "dhsagency": "Department of Homeland Security",
-      "screen": "Transportation Security Administration"
-    },
+    "1": {},
     "2": {
       "fed": "career civil servants"
     }
   },
   "The Hermit": {
     "1": {
-      "med2": "insurer regulations",
-      "retire": "social security benefits",
-      "advantage": "Medicare Advantage the default",
-      "costs": "provider options",
-      "limits": "lifetime caps"
+      "med2": "insurer regulations"
     },
     "2": {
-      "med2": "of insurers",
-      "advantage": "default enrollment plan",
-      "costs": "out of pocket expenses",
-      "networks": "choice of providers"
+      "med2": "of insurers"
     },
     "3": {
       "med3": "negotiating with pharmaceutical companies"
     },
-    "4": {
-      "retire": "retirement age"
-    },
-    "5": {
-      "limits": "lifetime caps"
-    }
+    "4": {},
+    "5": {}
   },
   "The Magician": {
-    "1": {
-      "tech": "user bans based on viewpoints",
-      "tech2": "TikTok",
-      "platform": "Section 230"
-    },
-    "2": {
-      "tech": "social media companies"
-    },
-    "3": {
-      "tech2": "ban TikTok"
-    }
+    "1": {},
+    "2": {},
+    "3": {}
   },
   "The Chariot": {
     "1": {
-      "health": "weaken protections",
-      "aca": "pre-existing conditions",
-      "preventive": "preventive health services"
+      "health": "weaken protections"
     },
     "2": {
-      "health": "weaken protections",
-      "aca": "preexisting health conditions",
-      "preventive": "vaccines and birth control"
+      "health": "weaken protections"
     }
   }
 };
@@ -1544,15 +849,13 @@ const marks = {
   enacted: ['§','Enacted · rollout pending'],
   partial: ['◐','Partial or limited'],
   limited: ['◐','State age check only'],
-  proposal: ['◇','Proposed only'],
   observed: ['↗','Measured outcome'],
-  context: ['i','Different outcome'],
   reversed: ['↶','Blocked or reversed'],
-  unverified: ['?','Unverified']
 };
 
 function annotateReading(reading, name, number) {
   const matches = actionMatches[name][number];
+  if (!Object.keys(matches).length) return;
   const heading = reading.querySelector('h3');
   const legend = document.createElement('div');
   legend.className = 'action-key';
