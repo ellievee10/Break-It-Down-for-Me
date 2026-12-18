@@ -164,7 +164,7 @@ dialog.onclick = e => { if (e.target === dialog) dialog.close(); };
 $('#previous').onclick = () => showSide(page-1);
 $('#advance').onclick = $('#next').onclick = () => showSide(page+1);
 $('#reading').onclick = e => {
-  if (!e.target.closest('a, button, .action-note, .action-key') && !getSelection().toString()) showSide(page+1);
+  if (!e.target.closest('a, button, .footnotes, .action-key') && !getSelection().toString()) showSide(page+1);
 };
 dialog.onkeydown = e => {
   if (e.key === 'ArrowLeft') showSide(page-1);
