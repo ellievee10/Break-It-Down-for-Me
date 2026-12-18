@@ -1,4 +1,4 @@
-// Dated actions and outcomes are separate from the original 2024 text.
+// Proposed identifies a policy described in the 2024 deck. Sources give policy context.
 const actions = {
   "paris": {
     "status": "done",
@@ -606,6 +606,386 @@ const actions = {
         "url": "https://www.epa.gov/regulations-emissions-vehicles-and-engines/final-rule-rescission-greenhouse-gas-endangerment"
       }
     ]
+  },
+  "parents": {
+    "status": "proposed",
+    "title": "Allow parents to sue schools over certain education rights",
+    "sources": [
+      {
+        "label": "Congress · H.R. 6860",
+        "url": "https://www.govinfo.gov/app/details/BILLS-119hr6860ih"
+      },
+      {
+        "label": "Education Department · complaints",
+        "url": "https://studentprivacy.ed.gov/faq/how-may-parent-or-eligible-student-file-ferpa-complaint-department-education"
+      }
+    ]
+  },
+  "subsidies": {
+    "status": "proposed",
+    "title": "Reduce farm subsidies",
+    "sources": [
+      {
+        "label": "USDA · Farmer Bridge Assistance",
+        "url": "https://www.fsa.usda.gov/resources/income-support/farmer-bridge-assistance-fba-program"
+      }
+    ]
+  },
+  "insurance": {
+    "status": "proposed",
+    "title": "Eliminate federal crop insurance",
+    "sources": [
+      {
+        "label": "USDA Risk Management Agency",
+        "url": "https://www.rma.usda.gov/policy-procedure/bulletins-memos/managers-bulletin/mgr-25-006-one-big-beautiful-bill-act-amendment"
+      }
+    ]
+  },
+  "farm3": {
+    "status": "proposed",
+    "title": "End Agriculture Risk Coverage and Price Loss Coverage",
+    "sources": [
+      {
+        "label": "Farm Service Agency",
+        "url": "https://www.fsa.usda.gov/resources/income-support/arc-plc"
+      }
+    ]
+  },
+  "easement": {
+    "status": "proposed",
+    "title": "Eliminate conservation easement programs",
+    "sources": [
+      {
+        "label": "USDA · conservation easements",
+        "url": "https://www.nrcs.usda.gov/state-offices/new-mexico/news/nrcs-new-mexico-announces-december-18th-application-deadline-for"
+      }
+    ]
+  },
+  "trade": {
+    "status": "proposed",
+    "title": "Repeal the two agricultural export programs",
+    "sources": [
+      {
+        "label": "USDA · Market Access",
+        "url": "https://fas.usda.gov/programs/market-access-program-map"
+      },
+      {
+        "label": "USDA · Foreign Market Development",
+        "url": "https://fas.usda.gov/programs/foreign-market-development-program-fmd"
+      }
+    ]
+  },
+  "kidswork": {
+    "status": "proposed",
+    "title": "Relax restrictions on hazardous work by minors",
+    "sources": [
+      {
+        "label": "Labor Department · ages 16–17",
+        "url": "https://www.dol.gov/agencies/whd/youthrules/young-workers/non-ag-16-17"
+      },
+      {
+        "label": "Labor Department · nonfarm occupations",
+        "url": "https://www.dol.gov/agencies/whd/fact-sheets/43-child-labor-non-agriculture"
+      }
+    ]
+  },
+  "service": {
+    "status": "proposed",
+    "title": "Limit VA care to service-connected conditions",
+    "sources": [
+      {
+        "label": "VA · 2026 copays",
+        "url": "https://www.va.gov/health-care/copay-rates/"
+      },
+      {
+        "label": "VA · eligibility for free care",
+        "url": "https://www.va.gov/resources/can-i-get-free-health-care-and-prescriptions-as-a-veteran/"
+      }
+    ]
+  },
+  "dream": {
+    "status": "proposed",
+    "title": "End DACA protections",
+    "sources": [
+      {
+        "label": "USCIS · DACA renewals",
+        "url": "https://www.uscis.gov/i-821d"
+      }
+    ]
+  },
+  "temporary": {
+    "status": "proposed",
+    "title": "Restrict temporary worker visas",
+    "sources": [
+      {
+        "label": "Labor Department · H-2A",
+        "url": "https://flag.dol.gov/sites/default/files/2026-01/AEWR%20Archive%20Range%20Occupations%20Update%201.20.26.pdf#page=1"
+      },
+      {
+        "label": "USCIS · H-2B",
+        "url": "https://www.uscis.gov/working-in-the-united-states/temporary-workers/h-2b-non-agricultural-workers/temporary-increase-in-h-2b-nonimmigrant-visas-for-fy-2024"
+      }
+    ]
+  },
+  "blocks": {
+    "status": "proposed",
+    "title": "Replace Medicaid matching funds with block grants",
+    "sources": [
+      {
+        "label": "Medicaid.gov · federal matching",
+        "url": "https://www.medicaid.gov/medicaid/financial-management"
+      },
+      {
+        "label": "KFF · 2025 law",
+        "url": "https://www.kff.org/elections/midterm-election-update-medicaid-changes/"
+      }
+    ]
+  },
+  "retire": {
+    "status": "proposed",
+    "title": "Raise the full Social Security retirement age",
+    "sources": [
+      {
+        "label": "Social Security · birth-year table",
+        "url": "https://www.ssa.gov/oact/ProgData/nra.html"
+      },
+      {
+        "label": "Social Security · 2026",
+        "url": "https://www.ssa.gov/faqs/en/questions/KA-01885.html"
+      }
+    ]
+  },
+  "dhsagency": {
+    "status": "proposed",
+    "title": "Abolish the Department of Homeland Security",
+    "sources": [
+      {
+        "label": "Congress · Public Law 119-86",
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ86/pdf/PLAW-119publ86.pdf#page=8"
+      }
+    ]
+  },
+  "screen": {
+    "status": "proposed",
+    "title": "Privatize airport security screening",
+    "sources": [
+      {
+        "label": "Senate hearing · screening proposal",
+        "url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg65530/pdf/CHRG-119shrg65530.pdf#page=39"
+      },
+      {
+        "label": "Congress · 2026 funding",
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ86/pdf/PLAW-119publ86.pdf#page=8"
+      }
+    ]
+  },
+  "advantage": {
+    "status": "proposed",
+    "title": "Make Medicare Advantage the default",
+    "sources": [
+      {
+        "label": "Medicare · coverage choices",
+        "url": "https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options"
+      }
+    ]
+  },
+  "limits": {
+    "status": "proposed",
+    "title": "Set lifetime limits on Medicaid benefits",
+    "sources": [
+      {
+        "label": "Medicaid · nursing facilities",
+        "url": "https://www.medicaid.gov/medicaid/long-term-services-supports/institutional-long-term-care/nursing-facilities"
+      },
+      {
+        "label": "KFF · 2026 home care policies",
+        "url": "https://www.kff.org/medicaid/states-management-of-medicaid-home-care-spending-in-2026/"
+      }
+    ]
+  },
+  "tech": {
+    "status": "proposed",
+    "title": "Penalize platforms for content moderation decisions",
+    "sources": [
+      {
+        "label": "Federal Trade Commission",
+        "url": "https://www.ftc.gov/news-events/news/press-releases/2025/02/federal-trade-commission-launches-inquiry-tech-censorship"
+      }
+    ]
+  },
+  "tech2": {
+    "status": "proposed",
+    "title": "Ban TikTok nationwide",
+    "sources": [
+      {
+        "label": "White House",
+        "url": "https://www.whitehouse.gov/presidential-actions/2025/09/saving-tiktok-while-protecting-national-security/"
+      }
+    ]
+  },
+  "platform": {
+    "status": "proposed",
+    "title": "Change Section 230 protections",
+    "sources": [
+      {
+        "label": "U.S. Code · 47 USC 230",
+        "url": "https://uscode.house.gov/us/usc/t47/s230/"
+      },
+      {
+        "label": "Congress · S. 3546",
+        "url": "https://www.govinfo.gov/app/details/BILLS-119s3546is"
+      }
+    ]
+  },
+  "family": {
+    "status": "proposed",
+    "title": "Redirect child abuse prevention funds to marriage programs",
+    "sources": [
+      {
+        "label": "HHS · child abuse prevention grants",
+        "url": "https://acf.gov/sites/default/files/documents/acyfcb93590community_based_child_abuse_prevention_grants_states_and_0.pdf#page=1"
+      },
+      {
+        "label": "HHS · marriage and fatherhood grants",
+        "url": "https://acf.gov/sites/default/files/documents/opre/Healthy%20Marriage%20and%20Responsible%20Fatherhood%20%28Snapshot%29-508.pdf#page=1"
+      }
+    ]
+  },
+  "divorce": {
+    "status": "proposed",
+    "title": "End no-fault divorce",
+    "sources": [
+      {
+        "label": "Stateline · September 2026",
+        "url": "https://stateline.org/2026/09/11/divorce-becomes-next-battleground-as-states-debate-family-values/"
+      }
+    ]
+  },
+  "national": {
+    "status": "proposed",
+    "title": "Prohibit abortion nationwide",
+    "sources": [
+      {
+        "label": "KFF · state abortion policies",
+        "url": "https://www.kff.org/womens-health-policy/abortion-in-the-u-s-dashboard/"
+      }
+    ]
+  },
+  "medication": {
+    "status": "proposed",
+    "title": "Withdraw FDA approval of mifepristone",
+    "sources": [
+      {
+        "label": "FDA · mifepristone",
+        "url": "https://www.fda.gov/drugs/postmarket-drug-safety-information-patients-and-providers/questions-and-answers-mifepristone-medical-termination-pregnancy-through-ten-weeks-gestation"
+      }
+    ]
+  },
+  "mail": {
+    "status": "proposed",
+    "title": "Restrict mailing abortion medication under the Comstock Act",
+    "sources": [
+      {
+        "label": "FDA · pharmacy requirements",
+        "url": "https://www.fda.gov/drugs/postmarket-drug-safety-information-patients-and-providers/questions-and-answers-mifepristone-medical-termination-pregnancy-through-ten-weeks-gestation"
+      },
+      {
+        "label": "KFF · court action",
+        "url": "https://www.kff.org/quick-insights/supreme-court-leaves-mifepristone-access-unchanged-for-now/"
+      }
+    ]
+  },
+  "reporting": {
+    "status": "proposed",
+    "title": "Require nationwide abortion reporting",
+    "sources": [
+      {
+        "label": "CDC · abortion surveillance",
+        "url": "https://www.cdc.gov/reproductive-health/data-statistics/abortion-surveillance-system.html"
+      }
+    ]
+  },
+  "pill": {
+    "status": "proposed",
+    "title": "Remove emergency contraception from the coverage mandate",
+    "sources": [
+      {
+        "label": "HRSA · preventive services",
+        "url": "https://www.hrsa.gov/womens-guidelines"
+      }
+    ]
+  },
+  "child": {
+    "status": "proposed",
+    "title": "Eliminate the child tax credit",
+    "sources": [
+      {
+        "label": "Internal Revenue Service",
+        "url": "https://www.irs.gov/instructions/i1040s8"
+      }
+    ]
+  },
+  "premium": {
+    "status": "proposed",
+    "title": "Tax employer-sponsored health coverage",
+    "sources": [
+      {
+        "label": "IRS · employer coverage",
+        "url": "https://www.irs.gov/affordable-care-act/form-w-2-reporting-of-employer-sponsored-health-coverage"
+      }
+    ]
+  },
+  "deposits": {
+    "status": "proposed",
+    "title": "End FDIC deposit insurance",
+    "sources": [
+      {
+        "label": "FDIC · deposit coverage",
+        "url": "https://www.fdic.gov/deposit-insurance/deposit-insurance-glance-brochure-english.pdf#page=2"
+      }
+    ]
+  },
+  "forecast": {
+    "status": "proposed",
+    "title": "Privatize public weather forecasts",
+    "sources": [
+      {
+        "label": "National Weather Service · mission",
+        "url": "https://www.weather.gov/about/"
+      },
+      {
+        "label": "NWS · public forecast system",
+        "url": "https://www.weather.gov/media/lwx/NewNWSPages.pdf#page=1"
+      }
+    ]
+  },
+  "noaa": {
+    "status": "proposed",
+    "title": "Abolish NOAA",
+    "sources": [
+      {
+        "label": "National Weather Service · mission",
+        "url": "https://www.weather.gov/about/"
+      },
+      {
+        "label": "NWS · public forecast system",
+        "url": "https://www.weather.gov/media/lwx/NewNWSPages.pdf#page=1"
+      }
+    ]
+  },
+  "federalBan": {
+    "status": "proposed",
+    "title": "Federal ban on pornography",
+    "sources": [
+      {
+        "label": "Justice Department · federal obscenity law",
+        "url": "https://www.justice.gov/criminal/criminal-ceos/obscenity"
+      },
+      {
+        "label": "Related bill · S. 1671",
+        "url": "https://www.govinfo.gov/app/details/BILLS-119s1671is"
+      }
+    ]
   }
 };
 
@@ -618,7 +998,8 @@ const actionMatches = {
     },
     "2": {
       "education": "Abolish the Department of Education",
-      "school": "school choice"
+      "school": "school choice",
+      "parents": "sue schools"
     },
     "3": {
       "edu": "what local schools can teach",
@@ -636,13 +1017,15 @@ const actionMatches = {
       "emissions": "corporate pollution"
     },
     "2": {
-      "adult": "Ban on Pornography"
+      "adult": "free speech precedent",
+      "federalBan": "Ban on Pornography"
     },
     "3": {
       "bureau": "Consumer Financial Protection Bureau"
     },
     "4": {
-      "union2": "forming unions"
+      "union2": "forming unions",
+      "kidswork": "child labor"
     },
     "5": {
       "price": "small and medium sized farms",
@@ -663,7 +1046,9 @@ const actionMatches = {
       "h1b": "highly skilled experts"
     },
     "3": {
-      "biometric": "privacy"
+      "biometric": "privacy",
+      "dream": "500,000 Dreamers",
+      "temporary": "H-2A and H-2B temporary worker visas"
     }
   },
   "The Hanged Man": {
@@ -671,13 +1056,19 @@ const actionMatches = {
       "medicaid": "work requirements for Medicaid",
       "food3": "benefits for children",
       "head": "educational benefits",
-      "snap": "cutting food"
+      "snap": "cutting food",
+      "blocks": "block grants",
+      "retire": "retirement age"
     },
-    "2": {},
+    "2": {
+      "blocks": "block grant model"
+    },
     "3": {
       "medicaid": "work requirement for Medicaid"
     },
-    "4": {},
+    "4": {
+      "retire": "retirement age"
+    },
     "5": {
       "head": "Head Start program"
     }
@@ -687,8 +1078,12 @@ const actionMatches = {
       "snap": "SNAP benefits",
       "food3": "free school meal programs"
     },
-    "2": {},
-    "3": {},
+    "2": {
+      "family": "marriage-promotion programming"
+    },
+    "3": {
+      "kidswork": "dangerous conditions"
+    },
     "4": {
       "education": "of Education",
       "head": "Head Start program",
@@ -707,21 +1102,36 @@ const actionMatches = {
     }
   },
   "The Lovers": {
-    "1": {},
-    "2": {},
+    "1": {
+      "divorce": "no-fault divorce",
+      "family": "marriage-promotion programming"
+    },
+    "2": {
+      "divorce": "no-fault divorce"
+    },
     "3": {
       "snap": "SNAP benefits",
-      "food3": "free school meal programs"
+      "food3": "free school meal programs",
+      "family": "marriage-promotion programming"
     }
   },
   "The Empress": {
     "1": {
       "abort3": "federal funds for abortion healthcare coverage",
-      "birth": "contraception access"
+      "birth": "contraception access",
+      "national": "ban abortion nationwide",
+      "medication": "mifepristone",
+      "mail": "150-year-old law"
     },
-    "2": {},
+    "2": {
+      "national": "national abortion ban",
+      "medication": "mifepristone",
+      "mail": "Comstock Act",
+      "reporting": "report all abortions"
+    },
     "3": {
-      "birth": "contraception access"
+      "birth": "contraception access",
+      "pill": "week-after-pill"
     },
     "4": {
       "emergency": "Emergency Medical Treatment & Active Labor Act"
@@ -729,14 +1139,18 @@ const actionMatches = {
   },
   "The Wheel of Fortune": {
     "1": {
-      "tax2": "tax cuts for high-income earners"
+      "tax2": "tax cuts for high-income earners",
+      "child": "child tax credits"
     },
     "2": {
       "bank": "financial market risk-taking"
     },
-    "3": {},
+    "3": {
+      "premium": "tax on health insurance"
+    },
     "4": {
-      "bank": "bank regulation and supervision"
+      "bank": "bank regulation and supervision",
+      "deposits": "FDIC protection"
     },
     "5": {
       "loans": "loan forgiveness efforts",
@@ -747,7 +1161,8 @@ const actionMatches = {
     "1": {
       "education": "Department of Education",
       "doj4": "DOJ",
-      "fbi": "FBI"
+      "fbi": "FBI",
+      "dhsagency": "Homeland Security"
     },
     "2": {
       "workforce": "Fire tens of thousands of civil servants",
@@ -755,7 +1170,10 @@ const actionMatches = {
     },
     "3": {
       "education": "Dept. of Education",
-      "bureau": "Consumer Financial Protection Bureau"
+      "bureau": "Consumer Financial Protection Bureau",
+      "dhsagency": "Dept. of Homeland Security",
+      "screen": "TSA",
+      "noaa": "NOAA"
     }
   },
   "The Moon": {
@@ -788,15 +1206,23 @@ const actionMatches = {
       "ag2": "focus on sustainability",
       "clean": "green energy sources"
     },
-    "3": {}
+    "3": {
+      "forecast": "privatize weather forecasts"
+    }
   },
   "The Hierophant": {
     "1": {
-      "ag2": "sustainable agriculture"
+      "ag2": "sustainable agriculture",
+      "insurance": "Federal Crop Insurance program",
+      "subsidies": "cut farm subsidies"
     },
     "2": {
       "food": "Higher Food Prices",
-      "staff": "Farm Service Agency"
+      "staff": "Farm Service Agency",
+      "farm3": "Agriculture Risk and Price Loss Coverage",
+      "insurance": "Federal Crop Insurance program",
+      "easement": "Conservation and Easement programs",
+      "trade": "Foreign Market Development"
     }
   },
   "Strength": {
@@ -807,32 +1233,51 @@ const actionMatches = {
       "va2": "health"
     },
     "3": {
-      "va": "privatization of care"
+      "va": "privatization of care",
+      "service": "service-connected conditions"
     }
   },
   "The Emperor": {
-    "1": {},
+    "1": {
+      "dhsagency": "Department of Homeland Security",
+      "screen": "Transportation Security Administration"
+    },
     "2": {
       "fed": "career civil servants"
     }
   },
   "The Hermit": {
     "1": {
-      "med2": "insurer regulations"
+      "med2": "insurer regulations",
+      "advantage": "Medicare Advantage the default",
+      "limits": "lifetime caps"
     },
     "2": {
-      "med2": "of insurers"
+      "med2": "of insurers",
+      "advantage": "default enrollment plan"
     },
     "3": {
       "med3": "negotiating with pharmaceutical companies"
     },
-    "4": {},
-    "5": {}
+    "4": {
+      "retire": "retirement age"
+    },
+    "5": {
+      "limits": "lifetime caps"
+    }
   },
   "The Magician": {
-    "1": {},
-    "2": {},
-    "3": {}
+    "1": {
+      "tech": "user bans based on viewpoints",
+      "tech2": "TikTok",
+      "platform": "Section 230"
+    },
+    "2": {
+      "tech": "social media companies"
+    },
+    "3": {
+      "tech2": "ban TikTok"
+    }
   },
   "The Chariot": {
     "1": {
@@ -845,6 +1290,7 @@ const actionMatches = {
 };
 
 const marks = {
+  proposed: ['◇','Proposed'],
   done: ['✓','Implemented'],
   enacted: ['§','Enacted · rollout pending'],
   partial: ['◐','Partial or limited'],
@@ -901,7 +1347,11 @@ function annotateReading(reading, name, number) {
     note.innerHTML = '<div class="note-status"></div><strong></strong><div class="finding"></div>';
     note.firstElementChild.textContent = n + '  ·  ' + symbol + ' ' + label;
     note.querySelector('strong').textContent = title;
-    note.querySelector('.finding').textContent = text;
+    if (status === 'proposed') {
+      note.querySelector('.finding').textContent = 'Policy background';
+    } else {
+      note.querySelector('.finding').textContent = text;
+    }
     for (const source of sources) {
       const citation = document.createElement('a');
       citation.target = '_blank';

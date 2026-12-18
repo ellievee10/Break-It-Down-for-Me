@@ -128,3 +128,5 @@ article{display:flex;flex-direction:column;text-align:left;height:min(665px,89sv
 .action-note a{margin-top:8px}
 .action-note button{margin-top:5px;padding:7px 0;color:#573363;font:600 13px var(--sans)}
 @media(max-width:370px){.action-key{font-size:11px}.action-note{padding-inline:10px}}
+
+:is(.action-key b,.action-mark).proposed{background:#f7dfda;color:#572e49}
