@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Project 2025 Tarot</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="cards.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<main>
+<section id="intro">
+  <div class="ornament" aria-hidden="true">✧ ☽ ✦ ☾ ✧</div>
+  <h1><span>Unveil Your Policy Future</span>Project 2025 Decoded</h1>
+  <div class="scene">
+    <img src="assets/reader0.jpg" alt="">
+    <img src="assets/reader1.jpg" alt="A hooded tarot reader deals cards between two candles under a full moon.">
+  </div>
+  <div class="invitation">
+    <h2>The veils between today’s decisions and tomorrow’s outcomes are thin…</h2>
+    <p>Step into a realm where policy meets prophecy. Explore how Project 2025’s policy proposals could weave into the fabric of your personal and communal life.<br>Draw from our deck and discover the potential impacts on your future…</p>
+    <a class="enter" href="#deck">Enter <span aria-hidden="true">✦</span></a>
+  </div>
+</section>
+<section id="deck" hidden>
+  <header><a href="#intro">← &nbsp; Project 2025 Tarot</a><a href="https://vote.gov/register" target="_blank" rel="noopener">Register to Vote ↗<small>Define your own future</small></a></header>
+  <div class="context">
+    <p>Project 2025 is not a secret plan—far from it. It’s part of the 180-Day Playbook produced by The Heritage Foundation, detailing priorities for an incoming conservative president on day one.</p>
+    <blockquote>“This is Trump’s plan to take your power, your control, and your money.”</blockquote>
+  </div>
+  <div class="ornament" aria-hidden="true">✧ ✦ ✧</div>
+  <h2 tabindex="-1">Shuffle to see your fortune under Project 2025</h2>
+  <nav aria-label="Filter cards by generation"></nav>
+  <p id="status" aria-live="polite"></p>
+  <div id="spread"></div>
+  <footer>Project 2025 Tarot &nbsp; ✦ &nbsp; 2024 edition <a href="mailto:project2025tarot@gmail.com?subject=Project%202025%20Tarot">Contact Us ↗</a></footer>
+</section>
+</main>
+<dialog aria-labelledby="name">
+  <article>
+    <button class="close" aria-label="Close reading">×</button>
+    <small id="topic"></small><h2 id="name"></h2>
+    <div id="reading" aria-live="polite"></div>
+    <div class="controls">
+      <button id="previous" aria-label="Previous side">←</button>
+      <button id="advance"></button>
+      <button id="next" aria-label="Next side">→</button>
+    </div>
+  </article>
+</dialog>
+</body>
+</html>
