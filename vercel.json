@@ -1,5 +1,10 @@
 {
   "outputDirectory": "public",
+  "trailingSlash": true,
+  "rewrites": [
+    { "source": "/tarot/", "destination": "/reading-254eeb41a6ee7542/index.html" },
+    { "source": "/tarot/:path*", "destination": "/reading-254eeb41a6ee7542/:path*" }
+  ],
   "headers": [
     {
       "source": "/(.*)",
