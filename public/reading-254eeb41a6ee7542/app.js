@@ -93,12 +93,13 @@ function deal(group) {
     button.setAttribute('aria-pressed',Number(button.value) === group);
   const issues = selections[generations[group]];
   const visible = issues ? Object.keys(issues).map(name => byName.get(name)) : cards;
-  $('#status').textContent = visible.length + ' cards · Select a card to flip it' + (group < 0 ? '' : ' · Select ' + generations[group] + ' again to reset');
+  $('#status').textContent = visible.length + ' cards' + (group < 0 ? '' : ' · Select ' + generations[group] + ' again to reset');
   $('#spread').replaceChildren(...visible.map((card,index) => {
     const button = document.createElement('button');
     button.className = 'card';
     button.style.animationDelay = index * 25 + 'ms';
-    button.innerHTML = '<img alt=""><strong></strong><span></span>';
+    button.setAttribute('aria-haspopup', 'dialog');
+    button.innerHTML = '<strong></strong><span></span><img alt=""><b class="flip-action">Flip for details</b>';
     button.querySelector('img').src = card.art;
     button.querySelector('strong').textContent = card.name;
     button.querySelector('span').textContent = issues?.[card.name] ?? card.subtitle;

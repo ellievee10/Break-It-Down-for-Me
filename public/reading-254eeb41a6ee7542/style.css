@@ -37,8 +37,11 @@ nav button[aria-pressed=true]{background:#57258a;color:#fff1da;box-shadow:0 0 0 
 #spread{display:grid;max-width:1280px;margin:auto;grid-template-columns:repeat(6,minmax(0,1fr));gap:38px 2.4%;padding:20px 0 60px}
 .card{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;color:var(--lavender);font:clamp(12px,1.08vw,16px)/1.3 system-ui;animation:deal .38s backwards}
 .card span{font-size:.9em;margin:3px -6px 9px;min-height:2.6em}
-.card img{order:1;width:94%;aspect-ratio:243/413;object-fit:cover;border-radius:2px;box-shadow:0 9px 17px #09061088;transition:transform .25s,box-shadow .25s}
-.card:hover img{transform:translateY(-5px) rotate(-1deg);box-shadow:0 10px 26px #0009,0 0 0 2px var(--gold)}
+.card img{width:94%;aspect-ratio:243/413;object-fit:cover;border-radius:2px;box-shadow:0 9px 17px #09061088;transition:transform .25s,box-shadow .25s}
+ .flip-action{display:flex;align-items:center;justify-content:center;gap:.45em;width:94%;min-height:40px;margin-top:12px;border:1px solid #d8b785;border-radius:4px;color:#ffe2b1;background:#332939;font:600 clamp(12px,1vw,14px)/1.25 system-ui;transition:background .2s,color .2s}
+.flip-action::before{content:"↻";font:20px/1 system-ui}
+.card:is(:hover,:focus-visible) .flip-action{background:var(--pink);color:var(--purple);border-color:var(--pink)}
+.card:is(:hover,:focus-visible) img{transform:translateY(-5px) rotate(-1deg);box-shadow:0 10px 26px #0009,0 0 0 2px var(--gold)}
 @keyframes deal{from{opacity:0;transform:translateY(12px) rotate(-3deg)}}
 footer{border-top:1px solid #e5be8040}
 dialog{width:min(410px,92vw);padding:0;border:1px solid #ebd4ab;background:#fff9ef;color:#291d30;border-radius:13px;box-shadow:0 22px 80px #000b}
