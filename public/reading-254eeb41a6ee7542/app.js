@@ -125,6 +125,7 @@ function showSide(index) {
   const reading = $('#reading');
   reading.innerHTML = '<h3></h3>' + side.body;
   reading.querySelector('h3').textContent = side.title;
+  annotateReading(reading, current.name, page + 1);
   reading.scrollTop = 0;
   const last = page === current.pages.length - 1;
   $('#advance').innerHTML = (last ? 'Return to deck' : 'Deeper insights') +
@@ -163,7 +164,7 @@ dialog.onclick = e => { if (e.target === dialog) dialog.close(); };
 $('#previous').onclick = () => showSide(page-1);
 $('#advance').onclick = $('#next').onclick = () => showSide(page+1);
 $('#reading').onclick = e => {
-  if (!e.target.closest('a') && !getSelection().toString()) showSide(page+1);
+  if (!e.target.closest('a, button, .action-note, .action-key') && !getSelection().toString()) showSide(page+1);
 };
 dialog.onkeydown = e => {
   if (e.key === 'ArrowLeft') showSide(page-1);
