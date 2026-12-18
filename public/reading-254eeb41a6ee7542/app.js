@@ -99,7 +99,7 @@ function deal(group) {
     button.className = 'card';
     button.style.animationDelay = index * 25 + 'ms';
     button.setAttribute('aria-haspopup', 'dialog');
-    button.innerHTML = '<strong></strong><span></span><img alt=""><b class="flip-action">Flip for details</b>';
+    button.innerHTML = '<strong></strong><span></span><span class="card-face"><img alt=""><b class="flip-action"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10a9 9 0 1 0-2 8M21 4v6h-6"/></svg>Flip</b></span>';
     button.querySelector('img').src = card.art;
     button.querySelector('strong').textContent = card.name;
     button.querySelector('span').textContent = issues?.[card.name] ?? card.subtitle;
